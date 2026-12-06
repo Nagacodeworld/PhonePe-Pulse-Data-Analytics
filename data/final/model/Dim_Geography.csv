@@ -1,0 +1,2220 @@
+GeographyKey,GeographySource,GeographyLevel,State,GeographyName
+1,aggregated_transactions,State,andaman-&-nicobar-islands,andaman-&-nicobar-islands
+2,aggregated_transactions,State,andhra-pradesh,andhra-pradesh
+3,aggregated_transactions,State,arunachal-pradesh,arunachal-pradesh
+4,aggregated_transactions,State,assam,assam
+5,aggregated_transactions,State,bihar,bihar
+6,aggregated_transactions,State,chandigarh,chandigarh
+7,aggregated_transactions,State,chhattisgarh,chhattisgarh
+8,aggregated_transactions,State,dadra-&-nagar-haveli-&-daman-&-diu,dadra-&-nagar-haveli-&-daman-&-diu
+9,aggregated_transactions,State,delhi,delhi
+10,aggregated_transactions,State,goa,goa
+11,aggregated_transactions,State,gujarat,gujarat
+12,aggregated_transactions,State,haryana,haryana
+13,aggregated_transactions,State,himachal-pradesh,himachal-pradesh
+14,aggregated_transactions,State,jammu-&-kashmir,jammu-&-kashmir
+15,aggregated_transactions,State,jharkhand,jharkhand
+16,aggregated_transactions,State,karnataka,karnataka
+17,aggregated_transactions,State,kerala,kerala
+18,aggregated_transactions,State,ladakh,ladakh
+19,aggregated_transactions,State,lakshadweep,lakshadweep
+20,aggregated_transactions,State,madhya-pradesh,madhya-pradesh
+21,aggregated_transactions,State,maharashtra,maharashtra
+22,aggregated_transactions,State,manipur,manipur
+23,aggregated_transactions,State,meghalaya,meghalaya
+24,aggregated_transactions,State,mizoram,mizoram
+25,aggregated_transactions,State,nagaland,nagaland
+26,aggregated_transactions,State,odisha,odisha
+27,aggregated_transactions,State,puducherry,puducherry
+28,aggregated_transactions,State,punjab,punjab
+29,aggregated_transactions,State,rajasthan,rajasthan
+30,aggregated_transactions,State,sikkim,sikkim
+31,aggregated_transactions,State,tamil-nadu,tamil-nadu
+32,aggregated_transactions,State,telangana,telangana
+33,aggregated_transactions,State,tripura,tripura
+34,aggregated_transactions,State,uttar-pradesh,uttar-pradesh
+35,aggregated_transactions,State,uttarakhand,uttarakhand
+36,aggregated_transactions,State,west-bengal,west-bengal
+37,aggregated_users,State,andaman-&-nicobar-islands,andaman-&-nicobar-islands
+38,aggregated_users,State,andhra-pradesh,andhra-pradesh
+39,aggregated_users,State,arunachal-pradesh,arunachal-pradesh
+40,aggregated_users,State,assam,assam
+41,aggregated_users,State,bihar,bihar
+42,aggregated_users,State,chandigarh,chandigarh
+43,aggregated_users,State,chhattisgarh,chhattisgarh
+44,aggregated_users,State,dadra-&-nagar-haveli-&-daman-&-diu,dadra-&-nagar-haveli-&-daman-&-diu
+45,aggregated_users,State,delhi,delhi
+46,aggregated_users,State,goa,goa
+47,aggregated_users,State,gujarat,gujarat
+48,aggregated_users,State,haryana,haryana
+49,aggregated_users,State,himachal-pradesh,himachal-pradesh
+50,aggregated_users,State,jammu-&-kashmir,jammu-&-kashmir
+51,aggregated_users,State,jharkhand,jharkhand
+52,aggregated_users,State,karnataka,karnataka
+53,aggregated_users,State,kerala,kerala
+54,aggregated_users,State,ladakh,ladakh
+55,aggregated_users,State,lakshadweep,lakshadweep
+56,aggregated_users,State,madhya-pradesh,madhya-pradesh
+57,aggregated_users,State,maharashtra,maharashtra
+58,aggregated_users,State,manipur,manipur
+59,aggregated_users,State,meghalaya,meghalaya
+60,aggregated_users,State,mizoram,mizoram
+61,aggregated_users,State,nagaland,nagaland
+62,aggregated_users,State,odisha,odisha
+63,aggregated_users,State,puducherry,puducherry
+64,aggregated_users,State,punjab,punjab
+65,aggregated_users,State,rajasthan,rajasthan
+66,aggregated_users,State,sikkim,sikkim
+67,aggregated_users,State,tamil-nadu,tamil-nadu
+68,aggregated_users,State,telangana,telangana
+69,aggregated_users,State,tripura,tripura
+70,aggregated_users,State,uttar-pradesh,uttar-pradesh
+71,aggregated_users,State,uttarakhand,uttarakhand
+72,aggregated_users,State,west-bengal,west-bengal
+73,map_transactions,District,andaman-&-nicobar-islands,nicobars district
+74,map_transactions,District,andaman-&-nicobar-islands,north and middle andaman district
+75,map_transactions,District,andaman-&-nicobar-islands,south andaman district
+76,map_transactions,District,andhra-pradesh,anantapur district
+77,map_transactions,District,andhra-pradesh,chittoor district
+78,map_transactions,District,andhra-pradesh,east godavari district
+79,map_transactions,District,andhra-pradesh,guntur district
+80,map_transactions,District,andhra-pradesh,krishna district
+81,map_transactions,District,andhra-pradesh,kurnool district
+82,map_transactions,District,andhra-pradesh,prakasam district
+83,map_transactions,District,andhra-pradesh,spsr nellore district
+84,map_transactions,District,andhra-pradesh,srikakulam district
+85,map_transactions,District,andhra-pradesh,visakhapatnam district
+86,map_transactions,District,andhra-pradesh,vizianagaram district
+87,map_transactions,District,andhra-pradesh,west godavari district
+88,map_transactions,District,andhra-pradesh,ysr district
+89,map_transactions,District,arunachal-pradesh,anjaw district
+90,map_transactions,District,arunachal-pradesh,changlang district
+91,map_transactions,District,arunachal-pradesh,dibang valley district
+92,map_transactions,District,arunachal-pradesh,east kameng district
+93,map_transactions,District,arunachal-pradesh,east siang district
+94,map_transactions,District,arunachal-pradesh,kamle district
+95,map_transactions,District,arunachal-pradesh,kra daadi district
+96,map_transactions,District,arunachal-pradesh,kurung kumey district
+97,map_transactions,District,arunachal-pradesh,lepa rada district
+98,map_transactions,District,arunachal-pradesh,lohit district
+99,map_transactions,District,arunachal-pradesh,longding district
+100,map_transactions,District,arunachal-pradesh,lower dibang valley district
+101,map_transactions,District,arunachal-pradesh,lower siang district
+102,map_transactions,District,arunachal-pradesh,lower subansiri district
+103,map_transactions,District,arunachal-pradesh,namsai district
+104,map_transactions,District,arunachal-pradesh,pakke kessang district
+105,map_transactions,District,arunachal-pradesh,papum pare district
+106,map_transactions,District,arunachal-pradesh,shi yomi district
+107,map_transactions,District,arunachal-pradesh,siang district
+108,map_transactions,District,arunachal-pradesh,tawang district
+109,map_transactions,District,arunachal-pradesh,tirap district
+110,map_transactions,District,arunachal-pradesh,upper siang district
+111,map_transactions,District,arunachal-pradesh,upper subansiri district
+112,map_transactions,District,arunachal-pradesh,west kameng district
+113,map_transactions,District,arunachal-pradesh,west siang district
+114,map_transactions,District,assam,baksa district
+115,map_transactions,District,assam,barpeta district
+116,map_transactions,District,assam,biswanath district
+117,map_transactions,District,assam,bongaigaon district
+118,map_transactions,District,assam,cachar district
+119,map_transactions,District,assam,charaideo district
+120,map_transactions,District,assam,chirang district
+121,map_transactions,District,assam,darrang district
+122,map_transactions,District,assam,dhemaji district
+123,map_transactions,District,assam,dhubri district
+124,map_transactions,District,assam,dibrugarh district
+125,map_transactions,District,assam,dima hasao district
+126,map_transactions,District,assam,goalpara district
+127,map_transactions,District,assam,golaghat district
+128,map_transactions,District,assam,hailakandi district
+129,map_transactions,District,assam,hojai district
+130,map_transactions,District,assam,jorhat district
+131,map_transactions,District,assam,kamrup district
+132,map_transactions,District,assam,kamrup metropolitan district
+133,map_transactions,District,assam,karbi anglong district
+134,map_transactions,District,assam,karimganj district
+135,map_transactions,District,assam,kokrajhar district
+136,map_transactions,District,assam,lakhimpur district
+137,map_transactions,District,assam,majuli district
+138,map_transactions,District,assam,marigaon district
+139,map_transactions,District,assam,nagaon district
+140,map_transactions,District,assam,nalbari district
+141,map_transactions,District,assam,sivasagar district
+142,map_transactions,District,assam,sonitpur district
+143,map_transactions,District,assam,south salmara mancachar district
+144,map_transactions,District,assam,tinsukia district
+145,map_transactions,District,assam,udalguri district
+146,map_transactions,District,assam,west karbi anglong district
+147,map_transactions,District,bihar,araria district
+148,map_transactions,District,bihar,arwal district
+149,map_transactions,District,bihar,aurangabad district
+150,map_transactions,District,bihar,banka district
+151,map_transactions,District,bihar,begusarai district
+152,map_transactions,District,bihar,bhagalpur district
+153,map_transactions,District,bihar,bhojpur district
+154,map_transactions,District,bihar,buxar district
+155,map_transactions,District,bihar,darbhanga district
+156,map_transactions,District,bihar,gaya district
+157,map_transactions,District,bihar,gopalganj district
+158,map_transactions,District,bihar,jamui district
+159,map_transactions,District,bihar,jehanabad district
+160,map_transactions,District,bihar,kaimur bhabua district
+161,map_transactions,District,bihar,katihar district
+162,map_transactions,District,bihar,khagaria district
+163,map_transactions,District,bihar,kishanganj district
+164,map_transactions,District,bihar,lakhisarai district
+165,map_transactions,District,bihar,madhepura district
+166,map_transactions,District,bihar,madhubani district
+167,map_transactions,District,bihar,munger district
+168,map_transactions,District,bihar,muzaffarpur district
+169,map_transactions,District,bihar,nalanda district
+170,map_transactions,District,bihar,nawada district
+171,map_transactions,District,bihar,pashchim champaran district
+172,map_transactions,District,bihar,patna district
+173,map_transactions,District,bihar,purbi champaran district
+174,map_transactions,District,bihar,purnia district
+175,map_transactions,District,bihar,rohtas district
+176,map_transactions,District,bihar,saharsa district
+177,map_transactions,District,bihar,samastipur district
+178,map_transactions,District,bihar,saran district
+179,map_transactions,District,bihar,sheikhpura district
+180,map_transactions,District,bihar,sheohar district
+181,map_transactions,District,bihar,sitamarhi district
+182,map_transactions,District,bihar,siwan district
+183,map_transactions,District,bihar,supaul district
+184,map_transactions,District,bihar,vaishali district
+185,map_transactions,District,chandigarh,chandigarh district
+186,map_transactions,District,chhattisgarh,balod district
+187,map_transactions,District,chhattisgarh,baloda bazar district
+188,map_transactions,District,chhattisgarh,balrampur district
+189,map_transactions,District,chhattisgarh,bastar district
+190,map_transactions,District,chhattisgarh,bemetara district
+191,map_transactions,District,chhattisgarh,bijapur district
+192,map_transactions,District,chhattisgarh,bilaspur district
+193,map_transactions,District,chhattisgarh,dantewada district
+194,map_transactions,District,chhattisgarh,dhamtari district
+195,map_transactions,District,chhattisgarh,durg district
+196,map_transactions,District,chhattisgarh,gariyaband district
+197,map_transactions,District,chhattisgarh,janjgir champa district
+198,map_transactions,District,chhattisgarh,jashpur district
+199,map_transactions,District,chhattisgarh,kabirdham district
+200,map_transactions,District,chhattisgarh,kanker district
+201,map_transactions,District,chhattisgarh,kondagaon district
+202,map_transactions,District,chhattisgarh,korba district
+203,map_transactions,District,chhattisgarh,korea district
+204,map_transactions,District,chhattisgarh,mahasamund district
+205,map_transactions,District,chhattisgarh,mungeli district
+206,map_transactions,District,chhattisgarh,narayanpur district
+207,map_transactions,District,chhattisgarh,raigarh district
+208,map_transactions,District,chhattisgarh,raipur district
+209,map_transactions,District,chhattisgarh,rajnandgaon district
+210,map_transactions,District,chhattisgarh,sukma district
+211,map_transactions,District,chhattisgarh,surajpur district
+212,map_transactions,District,chhattisgarh,surguja district
+213,map_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli district
+214,map_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,daman district
+215,map_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,diu district
+216,map_transactions,District,delhi,central district
+217,map_transactions,District,delhi,east district
+218,map_transactions,District,delhi,new delhi district
+219,map_transactions,District,delhi,north district
+220,map_transactions,District,delhi,north east district
+221,map_transactions,District,delhi,north west district
+222,map_transactions,District,delhi,shahdara district
+223,map_transactions,District,delhi,south district
+224,map_transactions,District,delhi,south east delhi district
+225,map_transactions,District,delhi,south west district
+226,map_transactions,District,delhi,west district
+227,map_transactions,District,goa,north goa district
+228,map_transactions,District,goa,south goa district
+229,map_transactions,District,gujarat,ahmadabad district
+230,map_transactions,District,gujarat,amreli district
+231,map_transactions,District,gujarat,anand district
+232,map_transactions,District,gujarat,aravallis district
+233,map_transactions,District,gujarat,banas kantha district
+234,map_transactions,District,gujarat,bharuch district
+235,map_transactions,District,gujarat,bhavnagar district
+236,map_transactions,District,gujarat,botad district
+237,map_transactions,District,gujarat,chhotaudepur district
+238,map_transactions,District,gujarat,devbhumi dwarka district
+239,map_transactions,District,gujarat,dohad district
+240,map_transactions,District,gujarat,gandhinagar district
+241,map_transactions,District,gujarat,gir somnath district
+242,map_transactions,District,gujarat,jamnagar district
+243,map_transactions,District,gujarat,junagadh district
+244,map_transactions,District,gujarat,kachchh district
+245,map_transactions,District,gujarat,kheda district
+246,map_transactions,District,gujarat,mahesana district
+247,map_transactions,District,gujarat,mahisagar district
+248,map_transactions,District,gujarat,morbi district
+249,map_transactions,District,gujarat,narmada district
+250,map_transactions,District,gujarat,navsari district
+251,map_transactions,District,gujarat,panch mahals district
+252,map_transactions,District,gujarat,patan district
+253,map_transactions,District,gujarat,porbandar district
+254,map_transactions,District,gujarat,rajkot district
+255,map_transactions,District,gujarat,sabar kantha district
+256,map_transactions,District,gujarat,surat district
+257,map_transactions,District,gujarat,surendranagar district
+258,map_transactions,District,gujarat,tapi district
+259,map_transactions,District,gujarat,the dangs district
+260,map_transactions,District,gujarat,vadodara district
+261,map_transactions,District,gujarat,valsad district
+262,map_transactions,District,haryana,ambala district
+263,map_transactions,District,haryana,bhiwani district
+264,map_transactions,District,haryana,charkhi dadri district
+265,map_transactions,District,haryana,faridabad district
+266,map_transactions,District,haryana,fatehabad district
+267,map_transactions,District,haryana,gurugram district
+268,map_transactions,District,haryana,hisar district
+269,map_transactions,District,haryana,jhajjar district
+270,map_transactions,District,haryana,jind district
+271,map_transactions,District,haryana,kaithal district
+272,map_transactions,District,haryana,karnal district
+273,map_transactions,District,haryana,kurukshetra district
+274,map_transactions,District,haryana,mahendragarh district
+275,map_transactions,District,haryana,mewat district
+276,map_transactions,District,haryana,palwal district
+277,map_transactions,District,haryana,panchkula district
+278,map_transactions,District,haryana,panipat district
+279,map_transactions,District,haryana,rewari district
+280,map_transactions,District,haryana,rohtak district
+281,map_transactions,District,haryana,sirsa district
+282,map_transactions,District,haryana,sonipat district
+283,map_transactions,District,haryana,yamunanagar district
+284,map_transactions,District,himachal-pradesh,bilaspur district
+285,map_transactions,District,himachal-pradesh,chamba district
+286,map_transactions,District,himachal-pradesh,hamirpur district
+287,map_transactions,District,himachal-pradesh,kangra district
+288,map_transactions,District,himachal-pradesh,kinnaur district
+289,map_transactions,District,himachal-pradesh,kullu district
+290,map_transactions,District,himachal-pradesh,lahul and spiti district
+291,map_transactions,District,himachal-pradesh,mandi district
+292,map_transactions,District,himachal-pradesh,shimla district
+293,map_transactions,District,himachal-pradesh,sirmaur district
+294,map_transactions,District,himachal-pradesh,solan district
+295,map_transactions,District,himachal-pradesh,una district
+296,map_transactions,District,jammu-&-kashmir,anantnag district
+297,map_transactions,District,jammu-&-kashmir,bandipore district
+298,map_transactions,District,jammu-&-kashmir,baramulla district
+299,map_transactions,District,jammu-&-kashmir,budgam district
+300,map_transactions,District,jammu-&-kashmir,doda district
+301,map_transactions,District,jammu-&-kashmir,ganderbal district
+302,map_transactions,District,jammu-&-kashmir,jammu district
+303,map_transactions,District,jammu-&-kashmir,kathua district
+304,map_transactions,District,jammu-&-kashmir,kishtwar district
+305,map_transactions,District,jammu-&-kashmir,kulgam district
+306,map_transactions,District,jammu-&-kashmir,kupwara district
+307,map_transactions,District,jammu-&-kashmir,mirpur district
+308,map_transactions,District,jammu-&-kashmir,muzaffarabad district
+309,map_transactions,District,jammu-&-kashmir,poonch district
+310,map_transactions,District,jammu-&-kashmir,pulwama district
+311,map_transactions,District,jammu-&-kashmir,rajouri district
+312,map_transactions,District,jammu-&-kashmir,ramban district
+313,map_transactions,District,jammu-&-kashmir,reasi district
+314,map_transactions,District,jammu-&-kashmir,samba district
+315,map_transactions,District,jammu-&-kashmir,shopian district
+316,map_transactions,District,jammu-&-kashmir,srinagar district
+317,map_transactions,District,jammu-&-kashmir,udhampur district
+318,map_transactions,District,jharkhand,bokaro district
+319,map_transactions,District,jharkhand,chatra district
+320,map_transactions,District,jharkhand,deoghar district
+321,map_transactions,District,jharkhand,dhanbad district
+322,map_transactions,District,jharkhand,dumka district
+323,map_transactions,District,jharkhand,east singhbhum district
+324,map_transactions,District,jharkhand,garhwa district
+325,map_transactions,District,jharkhand,giridih district
+326,map_transactions,District,jharkhand,godda district
+327,map_transactions,District,jharkhand,gumla district
+328,map_transactions,District,jharkhand,hazaribagh district
+329,map_transactions,District,jharkhand,jamtara district
+330,map_transactions,District,jharkhand,khunti district
+331,map_transactions,District,jharkhand,koderma district
+332,map_transactions,District,jharkhand,latehar district
+333,map_transactions,District,jharkhand,lohardaga district
+334,map_transactions,District,jharkhand,pakur district
+335,map_transactions,District,jharkhand,palamu district
+336,map_transactions,District,jharkhand,ramgarh district
+337,map_transactions,District,jharkhand,ranchi district
+338,map_transactions,District,jharkhand,sahebganj district
+339,map_transactions,District,jharkhand,saraikela kharsawan district
+340,map_transactions,District,jharkhand,simdega district
+341,map_transactions,District,jharkhand,west singhbhum district
+342,map_transactions,District,karnataka,bagalkote district
+343,map_transactions,District,karnataka,ballari district
+344,map_transactions,District,karnataka,belagavi district
+345,map_transactions,District,karnataka,bengaluru rural district
+346,map_transactions,District,karnataka,bengaluru urban district
+347,map_transactions,District,karnataka,bidar district
+348,map_transactions,District,karnataka,chamarajanagara district
+349,map_transactions,District,karnataka,chikkaballapura district
+350,map_transactions,District,karnataka,chikkamagaluru district
+351,map_transactions,District,karnataka,chitradurga district
+352,map_transactions,District,karnataka,dakshina kannada district
+353,map_transactions,District,karnataka,davanagere district
+354,map_transactions,District,karnataka,dharwad district
+355,map_transactions,District,karnataka,gadag district
+356,map_transactions,District,karnataka,hassan district
+357,map_transactions,District,karnataka,haveri district
+358,map_transactions,District,karnataka,kalaburagi district
+359,map_transactions,District,karnataka,kodagu district
+360,map_transactions,District,karnataka,kolar district
+361,map_transactions,District,karnataka,koppal district
+362,map_transactions,District,karnataka,mandya district
+363,map_transactions,District,karnataka,mysuru district
+364,map_transactions,District,karnataka,raichur district
+365,map_transactions,District,karnataka,ramanagara district
+366,map_transactions,District,karnataka,shivamogga district
+367,map_transactions,District,karnataka,tumakuru district
+368,map_transactions,District,karnataka,udupi district
+369,map_transactions,District,karnataka,uttara kannada district
+370,map_transactions,District,karnataka,vijayapura district
+371,map_transactions,District,karnataka,yadgir district
+372,map_transactions,District,kerala,alappuzha district
+373,map_transactions,District,kerala,ernakulam district
+374,map_transactions,District,kerala,idukki district
+375,map_transactions,District,kerala,kannur district
+376,map_transactions,District,kerala,kasaragod district
+377,map_transactions,District,kerala,kollam district
+378,map_transactions,District,kerala,kottayam district
+379,map_transactions,District,kerala,kozhikode district
+380,map_transactions,District,kerala,malappuram district
+381,map_transactions,District,kerala,palakkad district
+382,map_transactions,District,kerala,pathanamthitta district
+383,map_transactions,District,kerala,thiruvananthapuram district
+384,map_transactions,District,kerala,thrissur district
+385,map_transactions,District,kerala,wayanad district
+386,map_transactions,District,ladakh,kargil district
+387,map_transactions,District,ladakh,leh ladakh district
+388,map_transactions,District,lakshadweep,lakshadweep district
+389,map_transactions,District,madhya-pradesh,agar malwa district
+390,map_transactions,District,madhya-pradesh,alirajpur district
+391,map_transactions,District,madhya-pradesh,anuppur district
+392,map_transactions,District,madhya-pradesh,ashoknagar district
+393,map_transactions,District,madhya-pradesh,balaghat district
+394,map_transactions,District,madhya-pradesh,barwani district
+395,map_transactions,District,madhya-pradesh,betul district
+396,map_transactions,District,madhya-pradesh,bhind district
+397,map_transactions,District,madhya-pradesh,bhopal district
+398,map_transactions,District,madhya-pradesh,burhanpur district
+399,map_transactions,District,madhya-pradesh,chhatarpur district
+400,map_transactions,District,madhya-pradesh,chhindwara district
+401,map_transactions,District,madhya-pradesh,damoh district
+402,map_transactions,District,madhya-pradesh,datia district
+403,map_transactions,District,madhya-pradesh,dewas district
+404,map_transactions,District,madhya-pradesh,dhar district
+405,map_transactions,District,madhya-pradesh,dindori district
+406,map_transactions,District,madhya-pradesh,east nimar district
+407,map_transactions,District,madhya-pradesh,guna district
+408,map_transactions,District,madhya-pradesh,gwalior district
+409,map_transactions,District,madhya-pradesh,harda district
+410,map_transactions,District,madhya-pradesh,hoshangabad district
+411,map_transactions,District,madhya-pradesh,indore district
+412,map_transactions,District,madhya-pradesh,jabalpur district
+413,map_transactions,District,madhya-pradesh,jhabua district
+414,map_transactions,District,madhya-pradesh,katni district
+415,map_transactions,District,madhya-pradesh,khargone district
+416,map_transactions,District,madhya-pradesh,mandla district
+417,map_transactions,District,madhya-pradesh,mandsaur district
+418,map_transactions,District,madhya-pradesh,morena district
+419,map_transactions,District,madhya-pradesh,narsinghpur district
+420,map_transactions,District,madhya-pradesh,neemuch district
+421,map_transactions,District,madhya-pradesh,niwari district
+422,map_transactions,District,madhya-pradesh,panna district
+423,map_transactions,District,madhya-pradesh,raisen district
+424,map_transactions,District,madhya-pradesh,rajgarh district
+425,map_transactions,District,madhya-pradesh,ratlam district
+426,map_transactions,District,madhya-pradesh,rewa district
+427,map_transactions,District,madhya-pradesh,sagar district
+428,map_transactions,District,madhya-pradesh,satna district
+429,map_transactions,District,madhya-pradesh,sehore district
+430,map_transactions,District,madhya-pradesh,seoni district
+431,map_transactions,District,madhya-pradesh,shahdol district
+432,map_transactions,District,madhya-pradesh,shajapur district
+433,map_transactions,District,madhya-pradesh,sheopur district
+434,map_transactions,District,madhya-pradesh,shivpuri district
+435,map_transactions,District,madhya-pradesh,sidhi district
+436,map_transactions,District,madhya-pradesh,singrauli district
+437,map_transactions,District,madhya-pradesh,tikamgarh district
+438,map_transactions,District,madhya-pradesh,ujjain district
+439,map_transactions,District,madhya-pradesh,umaria district
+440,map_transactions,District,madhya-pradesh,vidisha district
+441,map_transactions,District,maharashtra,ahmednagar district
+442,map_transactions,District,maharashtra,akola district
+443,map_transactions,District,maharashtra,amravati district
+444,map_transactions,District,maharashtra,aurangabad district
+445,map_transactions,District,maharashtra,beed district
+446,map_transactions,District,maharashtra,bhandara district
+447,map_transactions,District,maharashtra,buldhana district
+448,map_transactions,District,maharashtra,chandrapur district
+449,map_transactions,District,maharashtra,dhule district
+450,map_transactions,District,maharashtra,gadchiroli district
+451,map_transactions,District,maharashtra,gondia district
+452,map_transactions,District,maharashtra,hingoli district
+453,map_transactions,District,maharashtra,jalgaon district
+454,map_transactions,District,maharashtra,jalna district
+455,map_transactions,District,maharashtra,kolhapur district
+456,map_transactions,District,maharashtra,latur district
+457,map_transactions,District,maharashtra,mumbai district
+458,map_transactions,District,maharashtra,mumbai suburban district
+459,map_transactions,District,maharashtra,nagpur district
+460,map_transactions,District,maharashtra,nanded district
+461,map_transactions,District,maharashtra,nandurbar district
+462,map_transactions,District,maharashtra,nashik district
+463,map_transactions,District,maharashtra,osmanabad district
+464,map_transactions,District,maharashtra,palghar district
+465,map_transactions,District,maharashtra,parbhani district
+466,map_transactions,District,maharashtra,pune district
+467,map_transactions,District,maharashtra,raigad district
+468,map_transactions,District,maharashtra,ratnagiri district
+469,map_transactions,District,maharashtra,sangli district
+470,map_transactions,District,maharashtra,satara district
+471,map_transactions,District,maharashtra,sindhudurg district
+472,map_transactions,District,maharashtra,solapur district
+473,map_transactions,District,maharashtra,thane district
+474,map_transactions,District,maharashtra,wardha district
+475,map_transactions,District,maharashtra,washim district
+476,map_transactions,District,maharashtra,yavatmal district
+477,map_transactions,District,manipur,bishnupur district
+478,map_transactions,District,manipur,chandel district
+479,map_transactions,District,manipur,churachandpur district
+480,map_transactions,District,manipur,imphal east district
+481,map_transactions,District,manipur,imphal west district
+482,map_transactions,District,manipur,jiribam district
+483,map_transactions,District,manipur,kakching district
+484,map_transactions,District,manipur,kamjong district
+485,map_transactions,District,manipur,kangpokpi district
+486,map_transactions,District,manipur,noney district
+487,map_transactions,District,manipur,pherzawl district
+488,map_transactions,District,manipur,senapati district
+489,map_transactions,District,manipur,tamenglong district
+490,map_transactions,District,manipur,tengnoupal district
+491,map_transactions,District,manipur,thoubal district
+492,map_transactions,District,manipur,ukhrul district
+493,map_transactions,District,meghalaya,east garo hills district
+494,map_transactions,District,meghalaya,east jaintia hills district
+495,map_transactions,District,meghalaya,east khasi hills district
+496,map_transactions,District,meghalaya,north garo hills district
+497,map_transactions,District,meghalaya,ribhoi district
+498,map_transactions,District,meghalaya,south garo hills district
+499,map_transactions,District,meghalaya,south west garo hills district
+500,map_transactions,District,meghalaya,south west khasi hills district
+501,map_transactions,District,meghalaya,west garo hills district
+502,map_transactions,District,meghalaya,west jaintia hills district
+503,map_transactions,District,meghalaya,west khasi hills district
+504,map_transactions,District,mizoram,aizawl district
+505,map_transactions,District,mizoram,champhai district
+506,map_transactions,District,mizoram,kolasib district
+507,map_transactions,District,mizoram,lawngtlai district
+508,map_transactions,District,mizoram,lunglei district
+509,map_transactions,District,mizoram,mamit district
+510,map_transactions,District,mizoram,saiha district
+511,map_transactions,District,mizoram,serchhip district
+512,map_transactions,District,nagaland,dimapur district
+513,map_transactions,District,nagaland,kiphire district
+514,map_transactions,District,nagaland,kohima district
+515,map_transactions,District,nagaland,longleng district
+516,map_transactions,District,nagaland,mokokchung district
+517,map_transactions,District,nagaland,mon district
+518,map_transactions,District,nagaland,peren district
+519,map_transactions,District,nagaland,phek district
+520,map_transactions,District,nagaland,tuensang district
+521,map_transactions,District,nagaland,wokha district
+522,map_transactions,District,nagaland,zunheboto district
+523,map_transactions,District,odisha,anugul district
+524,map_transactions,District,odisha,balangir district
+525,map_transactions,District,odisha,baleshwar district
+526,map_transactions,District,odisha,bargarh district
+527,map_transactions,District,odisha,bhadrak district
+528,map_transactions,District,odisha,boudh district
+529,map_transactions,District,odisha,cuttack district
+530,map_transactions,District,odisha,deogarh district
+531,map_transactions,District,odisha,dhenkanal district
+532,map_transactions,District,odisha,gajapati district
+533,map_transactions,District,odisha,ganjam district
+534,map_transactions,District,odisha,jagatsinghapur district
+535,map_transactions,District,odisha,jajapur district
+536,map_transactions,District,odisha,jharsuguda district
+537,map_transactions,District,odisha,kalahandi district
+538,map_transactions,District,odisha,kandhamal district
+539,map_transactions,District,odisha,kendrapara district
+540,map_transactions,District,odisha,kendujhar district
+541,map_transactions,District,odisha,khordha district
+542,map_transactions,District,odisha,koraput district
+543,map_transactions,District,odisha,malkangiri district
+544,map_transactions,District,odisha,mayurbhanj district
+545,map_transactions,District,odisha,nabarangpur district
+546,map_transactions,District,odisha,nayagarh district
+547,map_transactions,District,odisha,nuapada district
+548,map_transactions,District,odisha,puri district
+549,map_transactions,District,odisha,rayagada district
+550,map_transactions,District,odisha,sambalpur district
+551,map_transactions,District,odisha,sonepur district
+552,map_transactions,District,odisha,sundargarh district
+553,map_transactions,District,puducherry,karaikal district
+554,map_transactions,District,puducherry,mahe district
+555,map_transactions,District,puducherry,puducherry district
+556,map_transactions,District,puducherry,yanam district
+557,map_transactions,District,punjab,amritsar district
+558,map_transactions,District,punjab,barnala district
+559,map_transactions,District,punjab,bathinda district
+560,map_transactions,District,punjab,faridkot district
+561,map_transactions,District,punjab,fatehgarh sahib district
+562,map_transactions,District,punjab,fazilka district
+563,map_transactions,District,punjab,firozepur district
+564,map_transactions,District,punjab,gurdaspur district
+565,map_transactions,District,punjab,hoshiarpur district
+566,map_transactions,District,punjab,jalandhar district
+567,map_transactions,District,punjab,kapurthala district
+568,map_transactions,District,punjab,ludhiana district
+569,map_transactions,District,punjab,mansa district
+570,map_transactions,District,punjab,moga district
+571,map_transactions,District,punjab,pathankot district
+572,map_transactions,District,punjab,patiala district
+573,map_transactions,District,punjab,rupnagar district
+574,map_transactions,District,punjab,sangrur district
+575,map_transactions,District,punjab,sas nagar district
+576,map_transactions,District,punjab,shahid bhagat singh nagar district
+577,map_transactions,District,punjab,sri muktsar sahib district
+578,map_transactions,District,punjab,tarn taran district
+579,map_transactions,District,rajasthan,ajmer district
+580,map_transactions,District,rajasthan,alwar district
+581,map_transactions,District,rajasthan,banswara district
+582,map_transactions,District,rajasthan,baran district
+583,map_transactions,District,rajasthan,barmer district
+584,map_transactions,District,rajasthan,bharatpur district
+585,map_transactions,District,rajasthan,bhilwara district
+586,map_transactions,District,rajasthan,bikaner district
+587,map_transactions,District,rajasthan,bundi district
+588,map_transactions,District,rajasthan,chittorgarh district
+589,map_transactions,District,rajasthan,churu district
+590,map_transactions,District,rajasthan,dausa district
+591,map_transactions,District,rajasthan,dholpur district
+592,map_transactions,District,rajasthan,dungarpur district
+593,map_transactions,District,rajasthan,ganganagar district
+594,map_transactions,District,rajasthan,hanumangarh district
+595,map_transactions,District,rajasthan,jaipur district
+596,map_transactions,District,rajasthan,jaisalmer district
+597,map_transactions,District,rajasthan,jalore district
+598,map_transactions,District,rajasthan,jhalawar district
+599,map_transactions,District,rajasthan,jhunjhunu district
+600,map_transactions,District,rajasthan,jodhpur district
+601,map_transactions,District,rajasthan,karauli district
+602,map_transactions,District,rajasthan,kota district
+603,map_transactions,District,rajasthan,nagaur district
+604,map_transactions,District,rajasthan,pali district
+605,map_transactions,District,rajasthan,pratapgarh district
+606,map_transactions,District,rajasthan,rajsamand district
+607,map_transactions,District,rajasthan,sawai madhopur district
+608,map_transactions,District,rajasthan,sikar district
+609,map_transactions,District,rajasthan,sirohi district
+610,map_transactions,District,rajasthan,tonk district
+611,map_transactions,District,rajasthan,udaipur district
+612,map_transactions,District,sikkim,east district
+613,map_transactions,District,sikkim,north district
+614,map_transactions,District,sikkim,south district
+615,map_transactions,District,sikkim,west district
+616,map_transactions,District,tamil-nadu,ariyalur district
+617,map_transactions,District,tamil-nadu,chengalpattu district
+618,map_transactions,District,tamil-nadu,chennai district
+619,map_transactions,District,tamil-nadu,coimbatore district
+620,map_transactions,District,tamil-nadu,cuddalore district
+621,map_transactions,District,tamil-nadu,dharmapuri district
+622,map_transactions,District,tamil-nadu,dindigul district
+623,map_transactions,District,tamil-nadu,erode district
+624,map_transactions,District,tamil-nadu,kallakkurichi district
+625,map_transactions,District,tamil-nadu,kancheepuram district
+626,map_transactions,District,tamil-nadu,kanniyakumari district
+627,map_transactions,District,tamil-nadu,karur district
+628,map_transactions,District,tamil-nadu,krishnagiri district
+629,map_transactions,District,tamil-nadu,madurai district
+630,map_transactions,District,tamil-nadu,nagapattinam district
+631,map_transactions,District,tamil-nadu,namakkal district
+632,map_transactions,District,tamil-nadu,perambalur district
+633,map_transactions,District,tamil-nadu,pudukkottai district
+634,map_transactions,District,tamil-nadu,ramanathapuram district
+635,map_transactions,District,tamil-nadu,ranipet district
+636,map_transactions,District,tamil-nadu,salem district
+637,map_transactions,District,tamil-nadu,sivaganga district
+638,map_transactions,District,tamil-nadu,tenkasi district
+639,map_transactions,District,tamil-nadu,thanjavur district
+640,map_transactions,District,tamil-nadu,the nilgiris district
+641,map_transactions,District,tamil-nadu,theni district
+642,map_transactions,District,tamil-nadu,thiruvallur district
+643,map_transactions,District,tamil-nadu,thiruvarur district
+644,map_transactions,District,tamil-nadu,thoothukkudi district
+645,map_transactions,District,tamil-nadu,tiruchirappalli district
+646,map_transactions,District,tamil-nadu,tirunelveli district
+647,map_transactions,District,tamil-nadu,tirupathur district
+648,map_transactions,District,tamil-nadu,tiruppur district
+649,map_transactions,District,tamil-nadu,tiruvannamalai district
+650,map_transactions,District,tamil-nadu,vellore district
+651,map_transactions,District,tamil-nadu,viluppuram district
+652,map_transactions,District,tamil-nadu,virudhunagar district
+653,map_transactions,District,telangana,adilabad district
+654,map_transactions,District,telangana,bhadradri kothagudem district
+655,map_transactions,District,telangana,hyderabad district
+656,map_transactions,District,telangana,jagtial district
+657,map_transactions,District,telangana,jangaon district
+658,map_transactions,District,telangana,jaya shankar bhalupally district
+659,map_transactions,District,telangana,jogulamba gadwal district
+660,map_transactions,District,telangana,kamareddy district
+661,map_transactions,District,telangana,karimnagar district
+662,map_transactions,District,telangana,khammam district
+663,map_transactions,District,telangana,kumuram bheem asifabad district
+664,map_transactions,District,telangana,mahabubabad district
+665,map_transactions,District,telangana,mahbubnagar district
+666,map_transactions,District,telangana,mancherial district
+667,map_transactions,District,telangana,medak district
+668,map_transactions,District,telangana,medchal malkajgiri district
+669,map_transactions,District,telangana,mulugu district
+670,map_transactions,District,telangana,nagarkurnool district
+671,map_transactions,District,telangana,nalgonda district
+672,map_transactions,District,telangana,narayanpet district
+673,map_transactions,District,telangana,nirmal district
+674,map_transactions,District,telangana,nizamabad district
+675,map_transactions,District,telangana,peddapalle district
+676,map_transactions,District,telangana,rajanna sircilla district
+677,map_transactions,District,telangana,rangareddy district
+678,map_transactions,District,telangana,sangareddy district
+679,map_transactions,District,telangana,siddipet district
+680,map_transactions,District,telangana,suryapet district
+681,map_transactions,District,telangana,vikarabad district
+682,map_transactions,District,telangana,wanaparthy district
+683,map_transactions,District,telangana,warangal rural district
+684,map_transactions,District,telangana,warangal urban district
+685,map_transactions,District,telangana,yadadri bhuvanagiri district
+686,map_transactions,District,tripura,dhalai district
+687,map_transactions,District,tripura,gomati district
+688,map_transactions,District,tripura,khowai district
+689,map_transactions,District,tripura,north tripura district
+690,map_transactions,District,tripura,sepahijala district
+691,map_transactions,District,tripura,south tripura district
+692,map_transactions,District,tripura,unakoti district
+693,map_transactions,District,tripura,west tripura district
+694,map_transactions,District,uttar-pradesh,agra district
+695,map_transactions,District,uttar-pradesh,aligarh district
+696,map_transactions,District,uttar-pradesh,ambedkar nagar district
+697,map_transactions,District,uttar-pradesh,amethi district
+698,map_transactions,District,uttar-pradesh,amroha district
+699,map_transactions,District,uttar-pradesh,auraiya district
+700,map_transactions,District,uttar-pradesh,ayodhya district
+701,map_transactions,District,uttar-pradesh,azamgarh district
+702,map_transactions,District,uttar-pradesh,baghpat district
+703,map_transactions,District,uttar-pradesh,bahraich district
+704,map_transactions,District,uttar-pradesh,ballia district
+705,map_transactions,District,uttar-pradesh,balrampur district
+706,map_transactions,District,uttar-pradesh,banda district
+707,map_transactions,District,uttar-pradesh,bara banki district
+708,map_transactions,District,uttar-pradesh,bareilly district
+709,map_transactions,District,uttar-pradesh,basti district
+710,map_transactions,District,uttar-pradesh,bhadohi district
+711,map_transactions,District,uttar-pradesh,bijnor district
+712,map_transactions,District,uttar-pradesh,budaun district
+713,map_transactions,District,uttar-pradesh,bulandshahr district
+714,map_transactions,District,uttar-pradesh,chandauli district
+715,map_transactions,District,uttar-pradesh,chitrakoot district
+716,map_transactions,District,uttar-pradesh,deoria district
+717,map_transactions,District,uttar-pradesh,etah district
+718,map_transactions,District,uttar-pradesh,etawah district
+719,map_transactions,District,uttar-pradesh,farrukhabad district
+720,map_transactions,District,uttar-pradesh,fatehpur district
+721,map_transactions,District,uttar-pradesh,firozabad district
+722,map_transactions,District,uttar-pradesh,gautam buddha nagar district
+723,map_transactions,District,uttar-pradesh,ghaziabad district
+724,map_transactions,District,uttar-pradesh,ghazipur district
+725,map_transactions,District,uttar-pradesh,gonda district
+726,map_transactions,District,uttar-pradesh,gorakhpur district
+727,map_transactions,District,uttar-pradesh,hamirpur district
+728,map_transactions,District,uttar-pradesh,hapur district
+729,map_transactions,District,uttar-pradesh,hardoi district
+730,map_transactions,District,uttar-pradesh,hathras district
+731,map_transactions,District,uttar-pradesh,jalaun district
+732,map_transactions,District,uttar-pradesh,jaunpur district
+733,map_transactions,District,uttar-pradesh,jhansi district
+734,map_transactions,District,uttar-pradesh,kannauj district
+735,map_transactions,District,uttar-pradesh,kanpur dehat district
+736,map_transactions,District,uttar-pradesh,kanpur nagar district
+737,map_transactions,District,uttar-pradesh,kasganj district
+738,map_transactions,District,uttar-pradesh,kaushambi district
+739,map_transactions,District,uttar-pradesh,kheri district
+740,map_transactions,District,uttar-pradesh,kushinagar district
+741,map_transactions,District,uttar-pradesh,lalitpur district
+742,map_transactions,District,uttar-pradesh,lucknow district
+743,map_transactions,District,uttar-pradesh,maharajganj district
+744,map_transactions,District,uttar-pradesh,mahoba district
+745,map_transactions,District,uttar-pradesh,mainpuri district
+746,map_transactions,District,uttar-pradesh,mathura district
+747,map_transactions,District,uttar-pradesh,mau district
+748,map_transactions,District,uttar-pradesh,meerut district
+749,map_transactions,District,uttar-pradesh,mirzapur district
+750,map_transactions,District,uttar-pradesh,moradabad district
+751,map_transactions,District,uttar-pradesh,muzaffarnagar district
+752,map_transactions,District,uttar-pradesh,pilibhit district
+753,map_transactions,District,uttar-pradesh,pratapgarh district
+754,map_transactions,District,uttar-pradesh,prayagraj district
+755,map_transactions,District,uttar-pradesh,rae bareli district
+756,map_transactions,District,uttar-pradesh,rampur district
+757,map_transactions,District,uttar-pradesh,saharanpur district
+758,map_transactions,District,uttar-pradesh,sambhal district
+759,map_transactions,District,uttar-pradesh,sant kabeer nagar district
+760,map_transactions,District,uttar-pradesh,shahjahanpur district
+761,map_transactions,District,uttar-pradesh,shamli district
+762,map_transactions,District,uttar-pradesh,shravasti district
+763,map_transactions,District,uttar-pradesh,siddharthnagar district
+764,map_transactions,District,uttar-pradesh,sitapur district
+765,map_transactions,District,uttar-pradesh,sonbhadra district
+766,map_transactions,District,uttar-pradesh,sultanpur district
+767,map_transactions,District,uttar-pradesh,unnao district
+768,map_transactions,District,uttar-pradesh,varanasi district
+769,map_transactions,District,uttarakhand,almora district
+770,map_transactions,District,uttarakhand,bageshwar district
+771,map_transactions,District,uttarakhand,chamoli district
+772,map_transactions,District,uttarakhand,champawat district
+773,map_transactions,District,uttarakhand,dehradun district
+774,map_transactions,District,uttarakhand,haridwar district
+775,map_transactions,District,uttarakhand,nainital district
+776,map_transactions,District,uttarakhand,pauri garhwal district
+777,map_transactions,District,uttarakhand,pithoragarh district
+778,map_transactions,District,uttarakhand,rudraprayag district
+779,map_transactions,District,uttarakhand,tehri garhwal district
+780,map_transactions,District,uttarakhand,udham singh nagar district
+781,map_transactions,District,uttarakhand,uttarkashi district
+782,map_transactions,District,west-bengal,alipurduar district
+783,map_transactions,District,west-bengal,bankura district
+784,map_transactions,District,west-bengal,birbhum district
+785,map_transactions,District,west-bengal,dakshin dinajpur district
+786,map_transactions,District,west-bengal,darjiling district
+787,map_transactions,District,west-bengal,hooghly district
+788,map_transactions,District,west-bengal,howrah district
+789,map_transactions,District,west-bengal,jalpaiguri district
+790,map_transactions,District,west-bengal,jhargram district
+791,map_transactions,District,west-bengal,kalimpong district
+792,map_transactions,District,west-bengal,koch bihar district
+793,map_transactions,District,west-bengal,kolkata district
+794,map_transactions,District,west-bengal,maldah district
+795,map_transactions,District,west-bengal,murshidabad district
+796,map_transactions,District,west-bengal,nadia district
+797,map_transactions,District,west-bengal,north twenty four parganas district
+798,map_transactions,District,west-bengal,paschim bardhaman district
+799,map_transactions,District,west-bengal,paschim medinipur district
+800,map_transactions,District,west-bengal,purba bardhaman district
+801,map_transactions,District,west-bengal,purba medinipur district
+802,map_transactions,District,west-bengal,purulia district
+803,map_transactions,District,west-bengal,south twenty four parganas district
+804,map_transactions,District,west-bengal,uttar dinajpur district
+805,map_users,District,andaman-&-nicobar-islands,nicobars district
+806,map_users,District,andaman-&-nicobar-islands,north and middle andaman district
+807,map_users,District,andaman-&-nicobar-islands,south andaman district
+808,map_users,District,andhra-pradesh,anantapur district
+809,map_users,District,andhra-pradesh,chittoor district
+810,map_users,District,andhra-pradesh,east godavari district
+811,map_users,District,andhra-pradesh,guntur district
+812,map_users,District,andhra-pradesh,krishna district
+813,map_users,District,andhra-pradesh,kurnool district
+814,map_users,District,andhra-pradesh,prakasam district
+815,map_users,District,andhra-pradesh,spsr nellore district
+816,map_users,District,andhra-pradesh,srikakulam district
+817,map_users,District,andhra-pradesh,visakhapatnam district
+818,map_users,District,andhra-pradesh,vizianagaram district
+819,map_users,District,andhra-pradesh,west godavari district
+820,map_users,District,andhra-pradesh,ysr district
+821,map_users,District,arunachal-pradesh,anjaw district
+822,map_users,District,arunachal-pradesh,changlang district
+823,map_users,District,arunachal-pradesh,dibang valley district
+824,map_users,District,arunachal-pradesh,east kameng district
+825,map_users,District,arunachal-pradesh,east siang district
+826,map_users,District,arunachal-pradesh,kamle district
+827,map_users,District,arunachal-pradesh,kra daadi district
+828,map_users,District,arunachal-pradesh,kurung kumey district
+829,map_users,District,arunachal-pradesh,lepa rada district
+830,map_users,District,arunachal-pradesh,lohit district
+831,map_users,District,arunachal-pradesh,longding district
+832,map_users,District,arunachal-pradesh,lower dibang valley district
+833,map_users,District,arunachal-pradesh,lower siang district
+834,map_users,District,arunachal-pradesh,lower subansiri district
+835,map_users,District,arunachal-pradesh,namsai district
+836,map_users,District,arunachal-pradesh,pakke kessang district
+837,map_users,District,arunachal-pradesh,papum pare district
+838,map_users,District,arunachal-pradesh,shi yomi district
+839,map_users,District,arunachal-pradesh,siang district
+840,map_users,District,arunachal-pradesh,tawang district
+841,map_users,District,arunachal-pradesh,tirap district
+842,map_users,District,arunachal-pradesh,upper siang district
+843,map_users,District,arunachal-pradesh,upper subansiri district
+844,map_users,District,arunachal-pradesh,west kameng district
+845,map_users,District,arunachal-pradesh,west siang district
+846,map_users,District,assam,baksa district
+847,map_users,District,assam,barpeta district
+848,map_users,District,assam,biswanath district
+849,map_users,District,assam,bongaigaon district
+850,map_users,District,assam,cachar district
+851,map_users,District,assam,charaideo district
+852,map_users,District,assam,chirang district
+853,map_users,District,assam,darrang district
+854,map_users,District,assam,dhemaji district
+855,map_users,District,assam,dhubri district
+856,map_users,District,assam,dibrugarh district
+857,map_users,District,assam,dima hasao district
+858,map_users,District,assam,goalpara district
+859,map_users,District,assam,golaghat district
+860,map_users,District,assam,hailakandi district
+861,map_users,District,assam,hojai district
+862,map_users,District,assam,jorhat district
+863,map_users,District,assam,kamrup district
+864,map_users,District,assam,kamrup metropolitan district
+865,map_users,District,assam,karbi anglong district
+866,map_users,District,assam,karimganj district
+867,map_users,District,assam,kokrajhar district
+868,map_users,District,assam,lakhimpur district
+869,map_users,District,assam,majuli district
+870,map_users,District,assam,marigaon district
+871,map_users,District,assam,nagaon district
+872,map_users,District,assam,nalbari district
+873,map_users,District,assam,sivasagar district
+874,map_users,District,assam,sonitpur district
+875,map_users,District,assam,south salmara mancachar district
+876,map_users,District,assam,tinsukia district
+877,map_users,District,assam,udalguri district
+878,map_users,District,assam,west karbi anglong district
+879,map_users,District,bihar,araria district
+880,map_users,District,bihar,arwal district
+881,map_users,District,bihar,aurangabad district
+882,map_users,District,bihar,banka district
+883,map_users,District,bihar,begusarai district
+884,map_users,District,bihar,bhagalpur district
+885,map_users,District,bihar,bhojpur district
+886,map_users,District,bihar,buxar district
+887,map_users,District,bihar,darbhanga district
+888,map_users,District,bihar,gaya district
+889,map_users,District,bihar,gopalganj district
+890,map_users,District,bihar,jamui district
+891,map_users,District,bihar,jehanabad district
+892,map_users,District,bihar,kaimur bhabua district
+893,map_users,District,bihar,katihar district
+894,map_users,District,bihar,khagaria district
+895,map_users,District,bihar,kishanganj district
+896,map_users,District,bihar,lakhisarai district
+897,map_users,District,bihar,madhepura district
+898,map_users,District,bihar,madhubani district
+899,map_users,District,bihar,munger district
+900,map_users,District,bihar,muzaffarpur district
+901,map_users,District,bihar,nalanda district
+902,map_users,District,bihar,nawada district
+903,map_users,District,bihar,pashchim champaran district
+904,map_users,District,bihar,patna district
+905,map_users,District,bihar,purbi champaran district
+906,map_users,District,bihar,purnia district
+907,map_users,District,bihar,rohtas district
+908,map_users,District,bihar,saharsa district
+909,map_users,District,bihar,samastipur district
+910,map_users,District,bihar,saran district
+911,map_users,District,bihar,sheikhpura district
+912,map_users,District,bihar,sheohar district
+913,map_users,District,bihar,sitamarhi district
+914,map_users,District,bihar,siwan district
+915,map_users,District,bihar,supaul district
+916,map_users,District,bihar,vaishali district
+917,map_users,District,chandigarh,chandigarh district
+918,map_users,District,chhattisgarh,balod district
+919,map_users,District,chhattisgarh,baloda bazar district
+920,map_users,District,chhattisgarh,balrampur district
+921,map_users,District,chhattisgarh,bastar district
+922,map_users,District,chhattisgarh,bemetara district
+923,map_users,District,chhattisgarh,bijapur district
+924,map_users,District,chhattisgarh,bilaspur district
+925,map_users,District,chhattisgarh,dantewada district
+926,map_users,District,chhattisgarh,dhamtari district
+927,map_users,District,chhattisgarh,durg district
+928,map_users,District,chhattisgarh,gariyaband district
+929,map_users,District,chhattisgarh,janjgir champa district
+930,map_users,District,chhattisgarh,jashpur district
+931,map_users,District,chhattisgarh,kabirdham district
+932,map_users,District,chhattisgarh,kanker district
+933,map_users,District,chhattisgarh,kondagaon district
+934,map_users,District,chhattisgarh,korba district
+935,map_users,District,chhattisgarh,korea district
+936,map_users,District,chhattisgarh,mahasamund district
+937,map_users,District,chhattisgarh,mungeli district
+938,map_users,District,chhattisgarh,narayanpur district
+939,map_users,District,chhattisgarh,raigarh district
+940,map_users,District,chhattisgarh,raipur district
+941,map_users,District,chhattisgarh,rajnandgaon district
+942,map_users,District,chhattisgarh,sukma district
+943,map_users,District,chhattisgarh,surajpur district
+944,map_users,District,chhattisgarh,surguja district
+945,map_users,District,dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli district
+946,map_users,District,dadra-&-nagar-haveli-&-daman-&-diu,daman district
+947,map_users,District,dadra-&-nagar-haveli-&-daman-&-diu,diu district
+948,map_users,District,delhi,central district
+949,map_users,District,delhi,east district
+950,map_users,District,delhi,new delhi district
+951,map_users,District,delhi,north district
+952,map_users,District,delhi,north east district
+953,map_users,District,delhi,north west district
+954,map_users,District,delhi,shahdara district
+955,map_users,District,delhi,south district
+956,map_users,District,delhi,south east delhi district
+957,map_users,District,delhi,south west district
+958,map_users,District,delhi,west district
+959,map_users,District,goa,north goa district
+960,map_users,District,goa,south goa district
+961,map_users,District,gujarat,ahmadabad district
+962,map_users,District,gujarat,amreli district
+963,map_users,District,gujarat,anand district
+964,map_users,District,gujarat,aravallis district
+965,map_users,District,gujarat,banas kantha district
+966,map_users,District,gujarat,bharuch district
+967,map_users,District,gujarat,bhavnagar district
+968,map_users,District,gujarat,botad district
+969,map_users,District,gujarat,chhotaudepur district
+970,map_users,District,gujarat,devbhumi dwarka district
+971,map_users,District,gujarat,dohad district
+972,map_users,District,gujarat,gandhinagar district
+973,map_users,District,gujarat,gir somnath district
+974,map_users,District,gujarat,jamnagar district
+975,map_users,District,gujarat,junagadh district
+976,map_users,District,gujarat,kachchh district
+977,map_users,District,gujarat,kheda district
+978,map_users,District,gujarat,mahesana district
+979,map_users,District,gujarat,mahisagar district
+980,map_users,District,gujarat,morbi district
+981,map_users,District,gujarat,narmada district
+982,map_users,District,gujarat,navsari district
+983,map_users,District,gujarat,panch mahals district
+984,map_users,District,gujarat,patan district
+985,map_users,District,gujarat,porbandar district
+986,map_users,District,gujarat,rajkot district
+987,map_users,District,gujarat,sabar kantha district
+988,map_users,District,gujarat,surat district
+989,map_users,District,gujarat,surendranagar district
+990,map_users,District,gujarat,tapi district
+991,map_users,District,gujarat,the dangs district
+992,map_users,District,gujarat,vadodara district
+993,map_users,District,gujarat,valsad district
+994,map_users,District,haryana,ambala district
+995,map_users,District,haryana,bhiwani district
+996,map_users,District,haryana,charkhi dadri district
+997,map_users,District,haryana,faridabad district
+998,map_users,District,haryana,fatehabad district
+999,map_users,District,haryana,gurugram district
+1000,map_users,District,haryana,hisar district
+1001,map_users,District,haryana,jhajjar district
+1002,map_users,District,haryana,jind district
+1003,map_users,District,haryana,kaithal district
+1004,map_users,District,haryana,karnal district
+1005,map_users,District,haryana,kurukshetra district
+1006,map_users,District,haryana,mahendragarh district
+1007,map_users,District,haryana,mewat district
+1008,map_users,District,haryana,palwal district
+1009,map_users,District,haryana,panchkula district
+1010,map_users,District,haryana,panipat district
+1011,map_users,District,haryana,rewari district
+1012,map_users,District,haryana,rohtak district
+1013,map_users,District,haryana,sirsa district
+1014,map_users,District,haryana,sonipat district
+1015,map_users,District,haryana,yamunanagar district
+1016,map_users,District,himachal-pradesh,bilaspur district
+1017,map_users,District,himachal-pradesh,chamba district
+1018,map_users,District,himachal-pradesh,hamirpur district
+1019,map_users,District,himachal-pradesh,kangra district
+1020,map_users,District,himachal-pradesh,kinnaur district
+1021,map_users,District,himachal-pradesh,kullu district
+1022,map_users,District,himachal-pradesh,lahul and spiti district
+1023,map_users,District,himachal-pradesh,mandi district
+1024,map_users,District,himachal-pradesh,shimla district
+1025,map_users,District,himachal-pradesh,sirmaur district
+1026,map_users,District,himachal-pradesh,solan district
+1027,map_users,District,himachal-pradesh,una district
+1028,map_users,District,jammu-&-kashmir,anantnag district
+1029,map_users,District,jammu-&-kashmir,bandipore district
+1030,map_users,District,jammu-&-kashmir,baramulla district
+1031,map_users,District,jammu-&-kashmir,budgam district
+1032,map_users,District,jammu-&-kashmir,doda district
+1033,map_users,District,jammu-&-kashmir,ganderbal district
+1034,map_users,District,jammu-&-kashmir,jammu district
+1035,map_users,District,jammu-&-kashmir,kathua district
+1036,map_users,District,jammu-&-kashmir,kishtwar district
+1037,map_users,District,jammu-&-kashmir,kulgam district
+1038,map_users,District,jammu-&-kashmir,kupwara district
+1039,map_users,District,jammu-&-kashmir,mirpur district
+1040,map_users,District,jammu-&-kashmir,muzaffarabad district
+1041,map_users,District,jammu-&-kashmir,poonch district
+1042,map_users,District,jammu-&-kashmir,pulwama district
+1043,map_users,District,jammu-&-kashmir,rajouri district
+1044,map_users,District,jammu-&-kashmir,ramban district
+1045,map_users,District,jammu-&-kashmir,reasi district
+1046,map_users,District,jammu-&-kashmir,samba district
+1047,map_users,District,jammu-&-kashmir,shopian district
+1048,map_users,District,jammu-&-kashmir,srinagar district
+1049,map_users,District,jammu-&-kashmir,udhampur district
+1050,map_users,District,jharkhand,bokaro district
+1051,map_users,District,jharkhand,chatra district
+1052,map_users,District,jharkhand,deoghar district
+1053,map_users,District,jharkhand,dhanbad district
+1054,map_users,District,jharkhand,dumka district
+1055,map_users,District,jharkhand,east singhbhum district
+1056,map_users,District,jharkhand,garhwa district
+1057,map_users,District,jharkhand,giridih district
+1058,map_users,District,jharkhand,godda district
+1059,map_users,District,jharkhand,gumla district
+1060,map_users,District,jharkhand,hazaribagh district
+1061,map_users,District,jharkhand,jamtara district
+1062,map_users,District,jharkhand,khunti district
+1063,map_users,District,jharkhand,koderma district
+1064,map_users,District,jharkhand,latehar district
+1065,map_users,District,jharkhand,lohardaga district
+1066,map_users,District,jharkhand,pakur district
+1067,map_users,District,jharkhand,palamu district
+1068,map_users,District,jharkhand,ramgarh district
+1069,map_users,District,jharkhand,ranchi district
+1070,map_users,District,jharkhand,sahebganj district
+1071,map_users,District,jharkhand,saraikela kharsawan district
+1072,map_users,District,jharkhand,simdega district
+1073,map_users,District,jharkhand,west singhbhum district
+1074,map_users,District,karnataka,bagalkote district
+1075,map_users,District,karnataka,ballari district
+1076,map_users,District,karnataka,belagavi district
+1077,map_users,District,karnataka,bengaluru rural district
+1078,map_users,District,karnataka,bengaluru urban district
+1079,map_users,District,karnataka,bidar district
+1080,map_users,District,karnataka,chamarajanagara district
+1081,map_users,District,karnataka,chikkaballapura district
+1082,map_users,District,karnataka,chikkamagaluru district
+1083,map_users,District,karnataka,chitradurga district
+1084,map_users,District,karnataka,dakshina kannada district
+1085,map_users,District,karnataka,davanagere district
+1086,map_users,District,karnataka,dharwad district
+1087,map_users,District,karnataka,gadag district
+1088,map_users,District,karnataka,hassan district
+1089,map_users,District,karnataka,haveri district
+1090,map_users,District,karnataka,kalaburagi district
+1091,map_users,District,karnataka,kodagu district
+1092,map_users,District,karnataka,kolar district
+1093,map_users,District,karnataka,koppal district
+1094,map_users,District,karnataka,mandya district
+1095,map_users,District,karnataka,mysuru district
+1096,map_users,District,karnataka,raichur district
+1097,map_users,District,karnataka,ramanagara district
+1098,map_users,District,karnataka,shivamogga district
+1099,map_users,District,karnataka,tumakuru district
+1100,map_users,District,karnataka,udupi district
+1101,map_users,District,karnataka,uttara kannada district
+1102,map_users,District,karnataka,vijayapura district
+1103,map_users,District,karnataka,yadgir district
+1104,map_users,District,kerala,alappuzha district
+1105,map_users,District,kerala,ernakulam district
+1106,map_users,District,kerala,idukki district
+1107,map_users,District,kerala,kannur district
+1108,map_users,District,kerala,kasaragod district
+1109,map_users,District,kerala,kollam district
+1110,map_users,District,kerala,kottayam district
+1111,map_users,District,kerala,kozhikode district
+1112,map_users,District,kerala,malappuram district
+1113,map_users,District,kerala,palakkad district
+1114,map_users,District,kerala,pathanamthitta district
+1115,map_users,District,kerala,thiruvananthapuram district
+1116,map_users,District,kerala,thrissur district
+1117,map_users,District,kerala,wayanad district
+1118,map_users,District,ladakh,kargil district
+1119,map_users,District,ladakh,leh ladakh district
+1120,map_users,District,lakshadweep,lakshadweep district
+1121,map_users,District,madhya-pradesh,agar malwa district
+1122,map_users,District,madhya-pradesh,alirajpur district
+1123,map_users,District,madhya-pradesh,anuppur district
+1124,map_users,District,madhya-pradesh,ashoknagar district
+1125,map_users,District,madhya-pradesh,balaghat district
+1126,map_users,District,madhya-pradesh,barwani district
+1127,map_users,District,madhya-pradesh,betul district
+1128,map_users,District,madhya-pradesh,bhind district
+1129,map_users,District,madhya-pradesh,bhopal district
+1130,map_users,District,madhya-pradesh,burhanpur district
+1131,map_users,District,madhya-pradesh,chhatarpur district
+1132,map_users,District,madhya-pradesh,chhindwara district
+1133,map_users,District,madhya-pradesh,damoh district
+1134,map_users,District,madhya-pradesh,datia district
+1135,map_users,District,madhya-pradesh,dewas district
+1136,map_users,District,madhya-pradesh,dhar district
+1137,map_users,District,madhya-pradesh,dindori district
+1138,map_users,District,madhya-pradesh,east nimar district
+1139,map_users,District,madhya-pradesh,guna district
+1140,map_users,District,madhya-pradesh,gwalior district
+1141,map_users,District,madhya-pradesh,harda district
+1142,map_users,District,madhya-pradesh,hoshangabad district
+1143,map_users,District,madhya-pradesh,indore district
+1144,map_users,District,madhya-pradesh,jabalpur district
+1145,map_users,District,madhya-pradesh,jhabua district
+1146,map_users,District,madhya-pradesh,katni district
+1147,map_users,District,madhya-pradesh,khargone district
+1148,map_users,District,madhya-pradesh,mandla district
+1149,map_users,District,madhya-pradesh,mandsaur district
+1150,map_users,District,madhya-pradesh,morena district
+1151,map_users,District,madhya-pradesh,narsinghpur district
+1152,map_users,District,madhya-pradesh,neemuch district
+1153,map_users,District,madhya-pradesh,niwari district
+1154,map_users,District,madhya-pradesh,panna district
+1155,map_users,District,madhya-pradesh,raisen district
+1156,map_users,District,madhya-pradesh,rajgarh district
+1157,map_users,District,madhya-pradesh,ratlam district
+1158,map_users,District,madhya-pradesh,rewa district
+1159,map_users,District,madhya-pradesh,sagar district
+1160,map_users,District,madhya-pradesh,satna district
+1161,map_users,District,madhya-pradesh,sehore district
+1162,map_users,District,madhya-pradesh,seoni district
+1163,map_users,District,madhya-pradesh,shahdol district
+1164,map_users,District,madhya-pradesh,shajapur district
+1165,map_users,District,madhya-pradesh,sheopur district
+1166,map_users,District,madhya-pradesh,shivpuri district
+1167,map_users,District,madhya-pradesh,sidhi district
+1168,map_users,District,madhya-pradesh,singrauli district
+1169,map_users,District,madhya-pradesh,tikamgarh district
+1170,map_users,District,madhya-pradesh,ujjain district
+1171,map_users,District,madhya-pradesh,umaria district
+1172,map_users,District,madhya-pradesh,vidisha district
+1173,map_users,District,maharashtra,ahmednagar district
+1174,map_users,District,maharashtra,akola district
+1175,map_users,District,maharashtra,amravati district
+1176,map_users,District,maharashtra,aurangabad district
+1177,map_users,District,maharashtra,beed district
+1178,map_users,District,maharashtra,bhandara district
+1179,map_users,District,maharashtra,buldhana district
+1180,map_users,District,maharashtra,chandrapur district
+1181,map_users,District,maharashtra,dhule district
+1182,map_users,District,maharashtra,gadchiroli district
+1183,map_users,District,maharashtra,gondia district
+1184,map_users,District,maharashtra,hingoli district
+1185,map_users,District,maharashtra,jalgaon district
+1186,map_users,District,maharashtra,jalna district
+1187,map_users,District,maharashtra,kolhapur district
+1188,map_users,District,maharashtra,latur district
+1189,map_users,District,maharashtra,mumbai district
+1190,map_users,District,maharashtra,mumbai suburban district
+1191,map_users,District,maharashtra,nagpur district
+1192,map_users,District,maharashtra,nanded district
+1193,map_users,District,maharashtra,nandurbar district
+1194,map_users,District,maharashtra,nashik district
+1195,map_users,District,maharashtra,osmanabad district
+1196,map_users,District,maharashtra,palghar district
+1197,map_users,District,maharashtra,parbhani district
+1198,map_users,District,maharashtra,pune district
+1199,map_users,District,maharashtra,raigad district
+1200,map_users,District,maharashtra,ratnagiri district
+1201,map_users,District,maharashtra,sangli district
+1202,map_users,District,maharashtra,satara district
+1203,map_users,District,maharashtra,sindhudurg district
+1204,map_users,District,maharashtra,solapur district
+1205,map_users,District,maharashtra,thane district
+1206,map_users,District,maharashtra,wardha district
+1207,map_users,District,maharashtra,washim district
+1208,map_users,District,maharashtra,yavatmal district
+1209,map_users,District,manipur,bishnupur district
+1210,map_users,District,manipur,chandel district
+1211,map_users,District,manipur,churachandpur district
+1212,map_users,District,manipur,imphal east district
+1213,map_users,District,manipur,imphal west district
+1214,map_users,District,manipur,jiribam district
+1215,map_users,District,manipur,kakching district
+1216,map_users,District,manipur,kamjong district
+1217,map_users,District,manipur,kangpokpi district
+1218,map_users,District,manipur,noney district
+1219,map_users,District,manipur,pherzawl district
+1220,map_users,District,manipur,senapati district
+1221,map_users,District,manipur,tamenglong district
+1222,map_users,District,manipur,tengnoupal district
+1223,map_users,District,manipur,thoubal district
+1224,map_users,District,manipur,ukhrul district
+1225,map_users,District,meghalaya,east garo hills district
+1226,map_users,District,meghalaya,east jaintia hills district
+1227,map_users,District,meghalaya,east khasi hills district
+1228,map_users,District,meghalaya,north garo hills district
+1229,map_users,District,meghalaya,ribhoi district
+1230,map_users,District,meghalaya,south garo hills district
+1231,map_users,District,meghalaya,south west garo hills district
+1232,map_users,District,meghalaya,south west khasi hills district
+1233,map_users,District,meghalaya,west garo hills district
+1234,map_users,District,meghalaya,west jaintia hills district
+1235,map_users,District,meghalaya,west khasi hills district
+1236,map_users,District,mizoram,aizawl district
+1237,map_users,District,mizoram,champhai district
+1238,map_users,District,mizoram,kolasib district
+1239,map_users,District,mizoram,lawngtlai district
+1240,map_users,District,mizoram,lunglei district
+1241,map_users,District,mizoram,mamit district
+1242,map_users,District,mizoram,saiha district
+1243,map_users,District,mizoram,serchhip district
+1244,map_users,District,nagaland,dimapur district
+1245,map_users,District,nagaland,kiphire district
+1246,map_users,District,nagaland,kohima district
+1247,map_users,District,nagaland,longleng district
+1248,map_users,District,nagaland,mokokchung district
+1249,map_users,District,nagaland,mon district
+1250,map_users,District,nagaland,peren district
+1251,map_users,District,nagaland,phek district
+1252,map_users,District,nagaland,tuensang district
+1253,map_users,District,nagaland,wokha district
+1254,map_users,District,nagaland,zunheboto district
+1255,map_users,District,odisha,anugul district
+1256,map_users,District,odisha,balangir district
+1257,map_users,District,odisha,baleshwar district
+1258,map_users,District,odisha,bargarh district
+1259,map_users,District,odisha,bhadrak district
+1260,map_users,District,odisha,boudh district
+1261,map_users,District,odisha,cuttack district
+1262,map_users,District,odisha,deogarh district
+1263,map_users,District,odisha,dhenkanal district
+1264,map_users,District,odisha,gajapati district
+1265,map_users,District,odisha,ganjam district
+1266,map_users,District,odisha,jagatsinghapur district
+1267,map_users,District,odisha,jajapur district
+1268,map_users,District,odisha,jharsuguda district
+1269,map_users,District,odisha,kalahandi district
+1270,map_users,District,odisha,kandhamal district
+1271,map_users,District,odisha,kendrapara district
+1272,map_users,District,odisha,kendujhar district
+1273,map_users,District,odisha,khordha district
+1274,map_users,District,odisha,koraput district
+1275,map_users,District,odisha,malkangiri district
+1276,map_users,District,odisha,mayurbhanj district
+1277,map_users,District,odisha,nabarangpur district
+1278,map_users,District,odisha,nayagarh district
+1279,map_users,District,odisha,nuapada district
+1280,map_users,District,odisha,puri district
+1281,map_users,District,odisha,rayagada district
+1282,map_users,District,odisha,sambalpur district
+1283,map_users,District,odisha,sonepur district
+1284,map_users,District,odisha,sundargarh district
+1285,map_users,District,puducherry,karaikal district
+1286,map_users,District,puducherry,mahe district
+1287,map_users,District,puducherry,puducherry district
+1288,map_users,District,puducherry,yanam district
+1289,map_users,District,punjab,amritsar district
+1290,map_users,District,punjab,barnala district
+1291,map_users,District,punjab,bathinda district
+1292,map_users,District,punjab,faridkot district
+1293,map_users,District,punjab,fatehgarh sahib district
+1294,map_users,District,punjab,fazilka district
+1295,map_users,District,punjab,firozepur district
+1296,map_users,District,punjab,gurdaspur district
+1297,map_users,District,punjab,hoshiarpur district
+1298,map_users,District,punjab,jalandhar district
+1299,map_users,District,punjab,kapurthala district
+1300,map_users,District,punjab,ludhiana district
+1301,map_users,District,punjab,mansa district
+1302,map_users,District,punjab,moga district
+1303,map_users,District,punjab,pathankot district
+1304,map_users,District,punjab,patiala district
+1305,map_users,District,punjab,rupnagar district
+1306,map_users,District,punjab,sangrur district
+1307,map_users,District,punjab,sas nagar district
+1308,map_users,District,punjab,shahid bhagat singh nagar district
+1309,map_users,District,punjab,sri muktsar sahib district
+1310,map_users,District,punjab,tarn taran district
+1311,map_users,District,rajasthan,ajmer district
+1312,map_users,District,rajasthan,alwar district
+1313,map_users,District,rajasthan,banswara district
+1314,map_users,District,rajasthan,baran district
+1315,map_users,District,rajasthan,barmer district
+1316,map_users,District,rajasthan,bharatpur district
+1317,map_users,District,rajasthan,bhilwara district
+1318,map_users,District,rajasthan,bikaner district
+1319,map_users,District,rajasthan,bundi district
+1320,map_users,District,rajasthan,chittorgarh district
+1321,map_users,District,rajasthan,churu district
+1322,map_users,District,rajasthan,dausa district
+1323,map_users,District,rajasthan,dholpur district
+1324,map_users,District,rajasthan,dungarpur district
+1325,map_users,District,rajasthan,ganganagar district
+1326,map_users,District,rajasthan,hanumangarh district
+1327,map_users,District,rajasthan,jaipur district
+1328,map_users,District,rajasthan,jaisalmer district
+1329,map_users,District,rajasthan,jalore district
+1330,map_users,District,rajasthan,jhalawar district
+1331,map_users,District,rajasthan,jhunjhunu district
+1332,map_users,District,rajasthan,jodhpur district
+1333,map_users,District,rajasthan,karauli district
+1334,map_users,District,rajasthan,kota district
+1335,map_users,District,rajasthan,nagaur district
+1336,map_users,District,rajasthan,pali district
+1337,map_users,District,rajasthan,pratapgarh district
+1338,map_users,District,rajasthan,rajsamand district
+1339,map_users,District,rajasthan,sawai madhopur district
+1340,map_users,District,rajasthan,sikar district
+1341,map_users,District,rajasthan,sirohi district
+1342,map_users,District,rajasthan,tonk district
+1343,map_users,District,rajasthan,udaipur district
+1344,map_users,District,sikkim,east district
+1345,map_users,District,sikkim,north district
+1346,map_users,District,sikkim,south district
+1347,map_users,District,sikkim,west district
+1348,map_users,District,tamil-nadu,ariyalur district
+1349,map_users,District,tamil-nadu,chengalpattu district
+1350,map_users,District,tamil-nadu,chennai district
+1351,map_users,District,tamil-nadu,coimbatore district
+1352,map_users,District,tamil-nadu,cuddalore district
+1353,map_users,District,tamil-nadu,dharmapuri district
+1354,map_users,District,tamil-nadu,dindigul district
+1355,map_users,District,tamil-nadu,erode district
+1356,map_users,District,tamil-nadu,kallakkurichi district
+1357,map_users,District,tamil-nadu,kancheepuram district
+1358,map_users,District,tamil-nadu,kanniyakumari district
+1359,map_users,District,tamil-nadu,karur district
+1360,map_users,District,tamil-nadu,krishnagiri district
+1361,map_users,District,tamil-nadu,madurai district
+1362,map_users,District,tamil-nadu,nagapattinam district
+1363,map_users,District,tamil-nadu,namakkal district
+1364,map_users,District,tamil-nadu,perambalur district
+1365,map_users,District,tamil-nadu,pudukkottai district
+1366,map_users,District,tamil-nadu,ramanathapuram district
+1367,map_users,District,tamil-nadu,ranipet district
+1368,map_users,District,tamil-nadu,salem district
+1369,map_users,District,tamil-nadu,sivaganga district
+1370,map_users,District,tamil-nadu,tenkasi district
+1371,map_users,District,tamil-nadu,thanjavur district
+1372,map_users,District,tamil-nadu,the nilgiris district
+1373,map_users,District,tamil-nadu,theni district
+1374,map_users,District,tamil-nadu,thiruvallur district
+1375,map_users,District,tamil-nadu,thiruvarur district
+1376,map_users,District,tamil-nadu,thoothukkudi district
+1377,map_users,District,tamil-nadu,tiruchirappalli district
+1378,map_users,District,tamil-nadu,tirunelveli district
+1379,map_users,District,tamil-nadu,tirupathur district
+1380,map_users,District,tamil-nadu,tiruppur district
+1381,map_users,District,tamil-nadu,tiruvannamalai district
+1382,map_users,District,tamil-nadu,vellore district
+1383,map_users,District,tamil-nadu,viluppuram district
+1384,map_users,District,tamil-nadu,virudhunagar district
+1385,map_users,District,telangana,adilabad district
+1386,map_users,District,telangana,bhadradri kothagudem district
+1387,map_users,District,telangana,hyderabad district
+1388,map_users,District,telangana,jagtial district
+1389,map_users,District,telangana,jangaon district
+1390,map_users,District,telangana,jaya shankar bhalupally district
+1391,map_users,District,telangana,jogulamba gadwal district
+1392,map_users,District,telangana,kamareddy district
+1393,map_users,District,telangana,karimnagar district
+1394,map_users,District,telangana,khammam district
+1395,map_users,District,telangana,kumuram bheem asifabad district
+1396,map_users,District,telangana,mahabubabad district
+1397,map_users,District,telangana,mahbubnagar district
+1398,map_users,District,telangana,mancherial district
+1399,map_users,District,telangana,medak district
+1400,map_users,District,telangana,medchal malkajgiri district
+1401,map_users,District,telangana,mulugu district
+1402,map_users,District,telangana,nagarkurnool district
+1403,map_users,District,telangana,nalgonda district
+1404,map_users,District,telangana,narayanpet district
+1405,map_users,District,telangana,nirmal district
+1406,map_users,District,telangana,nizamabad district
+1407,map_users,District,telangana,peddapalle district
+1408,map_users,District,telangana,rajanna sircilla district
+1409,map_users,District,telangana,rangareddy district
+1410,map_users,District,telangana,sangareddy district
+1411,map_users,District,telangana,siddipet district
+1412,map_users,District,telangana,suryapet district
+1413,map_users,District,telangana,vikarabad district
+1414,map_users,District,telangana,wanaparthy district
+1415,map_users,District,telangana,warangal rural district
+1416,map_users,District,telangana,warangal urban district
+1417,map_users,District,telangana,yadadri bhuvanagiri district
+1418,map_users,District,tripura,dhalai district
+1419,map_users,District,tripura,gomati district
+1420,map_users,District,tripura,khowai district
+1421,map_users,District,tripura,north tripura district
+1422,map_users,District,tripura,sepahijala district
+1423,map_users,District,tripura,south tripura district
+1424,map_users,District,tripura,unakoti district
+1425,map_users,District,tripura,west tripura district
+1426,map_users,District,uttar-pradesh,agra district
+1427,map_users,District,uttar-pradesh,aligarh district
+1428,map_users,District,uttar-pradesh,ambedkar nagar district
+1429,map_users,District,uttar-pradesh,amethi district
+1430,map_users,District,uttar-pradesh,amroha district
+1431,map_users,District,uttar-pradesh,auraiya district
+1432,map_users,District,uttar-pradesh,ayodhya district
+1433,map_users,District,uttar-pradesh,azamgarh district
+1434,map_users,District,uttar-pradesh,baghpat district
+1435,map_users,District,uttar-pradesh,bahraich district
+1436,map_users,District,uttar-pradesh,ballia district
+1437,map_users,District,uttar-pradesh,balrampur district
+1438,map_users,District,uttar-pradesh,banda district
+1439,map_users,District,uttar-pradesh,bara banki district
+1440,map_users,District,uttar-pradesh,bareilly district
+1441,map_users,District,uttar-pradesh,basti district
+1442,map_users,District,uttar-pradesh,bhadohi district
+1443,map_users,District,uttar-pradesh,bijnor district
+1444,map_users,District,uttar-pradesh,budaun district
+1445,map_users,District,uttar-pradesh,bulandshahr district
+1446,map_users,District,uttar-pradesh,chandauli district
+1447,map_users,District,uttar-pradesh,chitrakoot district
+1448,map_users,District,uttar-pradesh,deoria district
+1449,map_users,District,uttar-pradesh,etah district
+1450,map_users,District,uttar-pradesh,etawah district
+1451,map_users,District,uttar-pradesh,farrukhabad district
+1452,map_users,District,uttar-pradesh,fatehpur district
+1453,map_users,District,uttar-pradesh,firozabad district
+1454,map_users,District,uttar-pradesh,gautam buddha nagar district
+1455,map_users,District,uttar-pradesh,ghaziabad district
+1456,map_users,District,uttar-pradesh,ghazipur district
+1457,map_users,District,uttar-pradesh,gonda district
+1458,map_users,District,uttar-pradesh,gorakhpur district
+1459,map_users,District,uttar-pradesh,hamirpur district
+1460,map_users,District,uttar-pradesh,hapur district
+1461,map_users,District,uttar-pradesh,hardoi district
+1462,map_users,District,uttar-pradesh,hathras district
+1463,map_users,District,uttar-pradesh,jalaun district
+1464,map_users,District,uttar-pradesh,jaunpur district
+1465,map_users,District,uttar-pradesh,jhansi district
+1466,map_users,District,uttar-pradesh,kannauj district
+1467,map_users,District,uttar-pradesh,kanpur dehat district
+1468,map_users,District,uttar-pradesh,kanpur nagar district
+1469,map_users,District,uttar-pradesh,kasganj district
+1470,map_users,District,uttar-pradesh,kaushambi district
+1471,map_users,District,uttar-pradesh,kheri district
+1472,map_users,District,uttar-pradesh,kushinagar district
+1473,map_users,District,uttar-pradesh,lalitpur district
+1474,map_users,District,uttar-pradesh,lucknow district
+1475,map_users,District,uttar-pradesh,maharajganj district
+1476,map_users,District,uttar-pradesh,mahoba district
+1477,map_users,District,uttar-pradesh,mainpuri district
+1478,map_users,District,uttar-pradesh,mathura district
+1479,map_users,District,uttar-pradesh,mau district
+1480,map_users,District,uttar-pradesh,meerut district
+1481,map_users,District,uttar-pradesh,mirzapur district
+1482,map_users,District,uttar-pradesh,moradabad district
+1483,map_users,District,uttar-pradesh,muzaffarnagar district
+1484,map_users,District,uttar-pradesh,pilibhit district
+1485,map_users,District,uttar-pradesh,pratapgarh district
+1486,map_users,District,uttar-pradesh,prayagraj district
+1487,map_users,District,uttar-pradesh,rae bareli district
+1488,map_users,District,uttar-pradesh,rampur district
+1489,map_users,District,uttar-pradesh,saharanpur district
+1490,map_users,District,uttar-pradesh,sambhal district
+1491,map_users,District,uttar-pradesh,sant kabeer nagar district
+1492,map_users,District,uttar-pradesh,shahjahanpur district
+1493,map_users,District,uttar-pradesh,shamli district
+1494,map_users,District,uttar-pradesh,shravasti district
+1495,map_users,District,uttar-pradesh,siddharthnagar district
+1496,map_users,District,uttar-pradesh,sitapur district
+1497,map_users,District,uttar-pradesh,sonbhadra district
+1498,map_users,District,uttar-pradesh,sultanpur district
+1499,map_users,District,uttar-pradesh,unnao district
+1500,map_users,District,uttar-pradesh,varanasi district
+1501,map_users,District,uttarakhand,almora district
+1502,map_users,District,uttarakhand,bageshwar district
+1503,map_users,District,uttarakhand,chamoli district
+1504,map_users,District,uttarakhand,champawat district
+1505,map_users,District,uttarakhand,dehradun district
+1506,map_users,District,uttarakhand,haridwar district
+1507,map_users,District,uttarakhand,nainital district
+1508,map_users,District,uttarakhand,pauri garhwal district
+1509,map_users,District,uttarakhand,pithoragarh district
+1510,map_users,District,uttarakhand,rudraprayag district
+1511,map_users,District,uttarakhand,tehri garhwal district
+1512,map_users,District,uttarakhand,udham singh nagar district
+1513,map_users,District,uttarakhand,uttarkashi district
+1514,map_users,District,west-bengal,alipurduar district
+1515,map_users,District,west-bengal,bankura district
+1516,map_users,District,west-bengal,birbhum district
+1517,map_users,District,west-bengal,dakshin dinajpur district
+1518,map_users,District,west-bengal,darjiling district
+1519,map_users,District,west-bengal,hooghly district
+1520,map_users,District,west-bengal,howrah district
+1521,map_users,District,west-bengal,jalpaiguri district
+1522,map_users,District,west-bengal,jhargram district
+1523,map_users,District,west-bengal,kalimpong district
+1524,map_users,District,west-bengal,koch bihar district
+1525,map_users,District,west-bengal,kolkata district
+1526,map_users,District,west-bengal,maldah district
+1527,map_users,District,west-bengal,murshidabad district
+1528,map_users,District,west-bengal,nadia district
+1529,map_users,District,west-bengal,north twenty four parganas district
+1530,map_users,District,west-bengal,paschim bardhaman district
+1531,map_users,District,west-bengal,paschim medinipur district
+1532,map_users,District,west-bengal,purba bardhaman district
+1533,map_users,District,west-bengal,purba medinipur district
+1534,map_users,District,west-bengal,purulia district
+1535,map_users,District,west-bengal,south twenty four parganas district
+1536,map_users,District,west-bengal,uttar dinajpur district
+1537,top_transactions,District,andaman-&-nicobar-islands,nicobars
+1538,top_transactions,District,andaman-&-nicobar-islands,north and middle andaman
+1539,top_transactions,District,andaman-&-nicobar-islands,south andaman
+1540,top_transactions,District,andhra-pradesh,anantapur
+1541,top_transactions,District,andhra-pradesh,chittoor
+1542,top_transactions,District,andhra-pradesh,east godavari
+1543,top_transactions,District,andhra-pradesh,guntur
+1544,top_transactions,District,andhra-pradesh,krishna
+1545,top_transactions,District,andhra-pradesh,kurnool
+1546,top_transactions,District,andhra-pradesh,prakasam
+1547,top_transactions,District,andhra-pradesh,spsr nellore
+1548,top_transactions,District,andhra-pradesh,visakhapatnam
+1549,top_transactions,District,andhra-pradesh,west godavari
+1550,top_transactions,District,andhra-pradesh,ysr
+1551,top_transactions,District,arunachal-pradesh,changlang
+1552,top_transactions,District,arunachal-pradesh,east siang
+1553,top_transactions,District,arunachal-pradesh,lohit
+1554,top_transactions,District,arunachal-pradesh,longding
+1555,top_transactions,District,arunachal-pradesh,lower dibang valley
+1556,top_transactions,District,arunachal-pradesh,lower siang
+1557,top_transactions,District,arunachal-pradesh,lower subansiri
+1558,top_transactions,District,arunachal-pradesh,namsai
+1559,top_transactions,District,arunachal-pradesh,papum pare
+1560,top_transactions,District,arunachal-pradesh,tawang
+1561,top_transactions,District,arunachal-pradesh,tirap
+1562,top_transactions,District,arunachal-pradesh,west kameng
+1563,top_transactions,District,arunachal-pradesh,west siang
+1564,top_transactions,District,assam,barpeta
+1565,top_transactions,District,assam,bongaigaon
+1566,top_transactions,District,assam,cachar
+1567,top_transactions,District,assam,darrang
+1568,top_transactions,District,assam,dhubri
+1569,top_transactions,District,assam,dibrugarh
+1570,top_transactions,District,assam,goalpara
+1571,top_transactions,District,assam,golaghat
+1572,top_transactions,District,assam,jorhat
+1573,top_transactions,District,assam,kamrup
+1574,top_transactions,District,assam,kamrup metropolitan
+1575,top_transactions,District,assam,marigaon
+1576,top_transactions,District,assam,nagaon
+1577,top_transactions,District,assam,sonitpur
+1578,top_transactions,District,assam,tinsukia
+1579,top_transactions,District,bihar,bhagalpur
+1580,top_transactions,District,bihar,darbhanga
+1581,top_transactions,District,bihar,gaya
+1582,top_transactions,District,bihar,madhubani
+1583,top_transactions,District,bihar,muzaffarpur
+1584,top_transactions,District,bihar,nalanda
+1585,top_transactions,District,bihar,pashchim champaran
+1586,top_transactions,District,bihar,patna
+1587,top_transactions,District,bihar,purbi champaran
+1588,top_transactions,District,bihar,purnia
+1589,top_transactions,District,bihar,rohtas
+1590,top_transactions,District,bihar,samastipur
+1591,top_transactions,District,bihar,saran
+1592,top_transactions,District,bihar,sitamarhi
+1593,top_transactions,District,bihar,siwan
+1594,top_transactions,District,bihar,vaishali
+1595,top_transactions,District,chandigarh,chandigarh
+1596,top_transactions,District,chhattisgarh,baloda bazar
+1597,top_transactions,District,chhattisgarh,bilaspur
+1598,top_transactions,District,chhattisgarh,durg
+1599,top_transactions,District,chhattisgarh,janjgir champa
+1600,top_transactions,District,chhattisgarh,korba
+1601,top_transactions,District,chhattisgarh,mahasamund
+1602,top_transactions,District,chhattisgarh,raigarh
+1603,top_transactions,District,chhattisgarh,raipur
+1604,top_transactions,District,chhattisgarh,rajnandgaon
+1605,top_transactions,District,chhattisgarh,surguja
+1606,top_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli
+1607,top_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,daman
+1608,top_transactions,District,dadra-&-nagar-haveli-&-daman-&-diu,diu
+1609,top_transactions,District,delhi,central delhi
+1610,top_transactions,District,delhi,east
+1611,top_transactions,District,delhi,new delhi
+1612,top_transactions,District,delhi,north
+1613,top_transactions,District,delhi,north east
+1614,top_transactions,District,delhi,north west
+1615,top_transactions,District,delhi,shahdara
+1616,top_transactions,District,delhi,south
+1617,top_transactions,District,delhi,south east delhi
+1618,top_transactions,District,delhi,south west
+1619,top_transactions,District,delhi,west
+1620,top_transactions,District,goa,north goa
+1621,top_transactions,District,goa,south goa
+1622,top_transactions,District,gujarat,ahmadabad
+1623,top_transactions,District,gujarat,anand
+1624,top_transactions,District,gujarat,banas kantha
+1625,top_transactions,District,gujarat,bharuch
+1626,top_transactions,District,gujarat,bhavnagar
+1627,top_transactions,District,gujarat,gandhinagar
+1628,top_transactions,District,gujarat,kachchh
+1629,top_transactions,District,gujarat,mahesana
+1630,top_transactions,District,gujarat,navsari
+1631,top_transactions,District,gujarat,rajkot
+1632,top_transactions,District,gujarat,surat
+1633,top_transactions,District,gujarat,vadodara
+1634,top_transactions,District,gujarat,valsad
+1635,top_transactions,District,haryana,ambala
+1636,top_transactions,District,haryana,bhiwani
+1637,top_transactions,District,haryana,faridabad
+1638,top_transactions,District,haryana,gurugram
+1639,top_transactions,District,haryana,hisar
+1640,top_transactions,District,haryana,jhajjar
+1641,top_transactions,District,haryana,karnal
+1642,top_transactions,District,haryana,mewat
+1643,top_transactions,District,haryana,palwal
+1644,top_transactions,District,haryana,panipat
+1645,top_transactions,District,haryana,rewari
+1646,top_transactions,District,haryana,rohtak
+1647,top_transactions,District,haryana,sirsa
+1648,top_transactions,District,haryana,sonipat
+1649,top_transactions,District,himachal-pradesh,bilaspur
+1650,top_transactions,District,himachal-pradesh,chamba
+1651,top_transactions,District,himachal-pradesh,hamirpur
+1652,top_transactions,District,himachal-pradesh,kangra
+1653,top_transactions,District,himachal-pradesh,kullu
+1654,top_transactions,District,himachal-pradesh,mandi
+1655,top_transactions,District,himachal-pradesh,shimla
+1656,top_transactions,District,himachal-pradesh,sirmaur
+1657,top_transactions,District,himachal-pradesh,solan
+1658,top_transactions,District,himachal-pradesh,una
+1659,top_transactions,District,jammu-&-kashmir,anantnag
+1660,top_transactions,District,jammu-&-kashmir,bandipore
+1661,top_transactions,District,jammu-&-kashmir,baramulla
+1662,top_transactions,District,jammu-&-kashmir,budgam
+1663,top_transactions,District,jammu-&-kashmir,ganderbal
+1664,top_transactions,District,jammu-&-kashmir,jammu
+1665,top_transactions,District,jammu-&-kashmir,kathua
+1666,top_transactions,District,jammu-&-kashmir,kulgam
+1667,top_transactions,District,jammu-&-kashmir,kupwara
+1668,top_transactions,District,jammu-&-kashmir,poonch
+1669,top_transactions,District,jammu-&-kashmir,pulwama
+1670,top_transactions,District,jammu-&-kashmir,rajouri
+1671,top_transactions,District,jammu-&-kashmir,ramban
+1672,top_transactions,District,jammu-&-kashmir,reasi
+1673,top_transactions,District,jammu-&-kashmir,samba
+1674,top_transactions,District,jammu-&-kashmir,srinagar
+1675,top_transactions,District,jammu-&-kashmir,udhampur
+1676,top_transactions,District,jharkhand,bokaro
+1677,top_transactions,District,jharkhand,deoghar
+1678,top_transactions,District,jharkhand,dhanbad
+1679,top_transactions,District,jharkhand,east singhbhum
+1680,top_transactions,District,jharkhand,garhwa
+1681,top_transactions,District,jharkhand,giridih
+1682,top_transactions,District,jharkhand,hazaribagh
+1683,top_transactions,District,jharkhand,koderma
+1684,top_transactions,District,jharkhand,palamu
+1685,top_transactions,District,jharkhand,ramgarh
+1686,top_transactions,District,jharkhand,ranchi
+1687,top_transactions,District,jharkhand,saraikela kharsawan
+1688,top_transactions,District,karnataka,ballari
+1689,top_transactions,District,karnataka,belagavi
+1690,top_transactions,District,karnataka,bengaluru rural
+1691,top_transactions,District,karnataka,bengaluru urban
+1692,top_transactions,District,karnataka,bidar
+1693,top_transactions,District,karnataka,dakshina kannada
+1694,top_transactions,District,karnataka,davanagere
+1695,top_transactions,District,karnataka,dharwad
+1696,top_transactions,District,karnataka,kalaburagi
+1697,top_transactions,District,karnataka,kolar
+1698,top_transactions,District,karnataka,mysuru
+1699,top_transactions,District,karnataka,ramanagara
+1700,top_transactions,District,karnataka,shivamogga
+1701,top_transactions,District,karnataka,tumakuru
+1702,top_transactions,District,kerala,alappuzha
+1703,top_transactions,District,kerala,ernakulam
+1704,top_transactions,District,kerala,kannur
+1705,top_transactions,District,kerala,kollam
+1706,top_transactions,District,kerala,kottayam
+1707,top_transactions,District,kerala,kozhikode
+1708,top_transactions,District,kerala,malappuram
+1709,top_transactions,District,kerala,palakkad
+1710,top_transactions,District,kerala,thiruvananthapuram
+1711,top_transactions,District,kerala,thrissur
+1712,top_transactions,District,ladakh,kargil
+1713,top_transactions,District,ladakh,leh ladakh
+1714,top_transactions,District,lakshadweep,lakshadweep
+1715,top_transactions,District,madhya-pradesh,bhopal
+1716,top_transactions,District,madhya-pradesh,chhindwara
+1717,top_transactions,District,madhya-pradesh,dewas
+1718,top_transactions,District,madhya-pradesh,dhar
+1719,top_transactions,District,madhya-pradesh,gwalior
+1720,top_transactions,District,madhya-pradesh,hoshangabad
+1721,top_transactions,District,madhya-pradesh,indore
+1722,top_transactions,District,madhya-pradesh,jabalpur
+1723,top_transactions,District,madhya-pradesh,narsinghpur
+1724,top_transactions,District,madhya-pradesh,rewa
+1725,top_transactions,District,madhya-pradesh,sagar
+1726,top_transactions,District,madhya-pradesh,satna
+1727,top_transactions,District,madhya-pradesh,sehore
+1728,top_transactions,District,madhya-pradesh,shahdol
+1729,top_transactions,District,madhya-pradesh,ujjain
+1730,top_transactions,District,maharashtra,ahmednagar
+1731,top_transactions,District,maharashtra,aurangabad
+1732,top_transactions,District,maharashtra,kolhapur
+1733,top_transactions,District,maharashtra,mumbai
+1734,top_transactions,District,maharashtra,mumbai suburban
+1735,top_transactions,District,maharashtra,nagpur
+1736,top_transactions,District,maharashtra,nashik
+1737,top_transactions,District,maharashtra,palghar
+1738,top_transactions,District,maharashtra,pune
+1739,top_transactions,District,maharashtra,raigad
+1740,top_transactions,District,maharashtra,solapur
+1741,top_transactions,District,maharashtra,thane
+1742,top_transactions,District,maharashtra,washim
+1743,top_transactions,District,manipur,bishnupur
+1744,top_transactions,District,manipur,chandel
+1745,top_transactions,District,manipur,churachandpur
+1746,top_transactions,District,manipur,imphal east
+1747,top_transactions,District,manipur,imphal west
+1748,top_transactions,District,manipur,jiribam
+1749,top_transactions,District,manipur,kakching
+1750,top_transactions,District,manipur,kangpokpi
+1751,top_transactions,District,manipur,senapati
+1752,top_transactions,District,manipur,tamenglong
+1753,top_transactions,District,manipur,tengnoupal
+1754,top_transactions,District,manipur,thoubal
+1755,top_transactions,District,manipur,ukhrul
+1756,top_transactions,District,meghalaya,east garo hills
+1757,top_transactions,District,meghalaya,east jaintia hills
+1758,top_transactions,District,meghalaya,east khasi hills
+1759,top_transactions,District,meghalaya,north garo hills
+1760,top_transactions,District,meghalaya,ribhoi
+1761,top_transactions,District,meghalaya,south garo hills
+1762,top_transactions,District,meghalaya,south west garo hills
+1763,top_transactions,District,meghalaya,west garo hills
+1764,top_transactions,District,meghalaya,west jaintia hills
+1765,top_transactions,District,meghalaya,west khasi hills
+1766,top_transactions,District,mizoram,aizawl
+1767,top_transactions,District,mizoram,champhai
+1768,top_transactions,District,mizoram,kolasib
+1769,top_transactions,District,mizoram,lawngtlai
+1770,top_transactions,District,mizoram,lunglei
+1771,top_transactions,District,mizoram,mamit
+1772,top_transactions,District,mizoram,saiha
+1773,top_transactions,District,mizoram,serchhip
+1774,top_transactions,District,nagaland,dimapur
+1775,top_transactions,District,nagaland,kiphire
+1776,top_transactions,District,nagaland,kohima
+1777,top_transactions,District,nagaland,longleng
+1778,top_transactions,District,nagaland,mokokchung
+1779,top_transactions,District,nagaland,mon
+1780,top_transactions,District,nagaland,peren
+1781,top_transactions,District,nagaland,phek
+1782,top_transactions,District,nagaland,tuensang
+1783,top_transactions,District,nagaland,wokha
+1784,top_transactions,District,nagaland,zunheboto
+1785,top_transactions,District,odisha,anugul
+1786,top_transactions,District,odisha,baleshwar
+1787,top_transactions,District,odisha,bhadrak
+1788,top_transactions,District,odisha,cuttack
+1789,top_transactions,District,odisha,dhenkanal
+1790,top_transactions,District,odisha,ganjam
+1791,top_transactions,District,odisha,jagatsinghapur
+1792,top_transactions,District,odisha,jajapur
+1793,top_transactions,District,odisha,kendujhar
+1794,top_transactions,District,odisha,khordha
+1795,top_transactions,District,odisha,mayurbhanj
+1796,top_transactions,District,odisha,nayagarh
+1797,top_transactions,District,odisha,puri
+1798,top_transactions,District,odisha,sambalpur
+1799,top_transactions,District,odisha,sundargarh
+1800,top_transactions,District,puducherry,karaikal
+1801,top_transactions,District,puducherry,mahe
+1802,top_transactions,District,puducherry,puducherry
+1803,top_transactions,District,puducherry,yanam
+1804,top_transactions,District,punjab,amritsar
+1805,top_transactions,District,punjab,bathinda
+1806,top_transactions,District,punjab,fazilka
+1807,top_transactions,District,punjab,hoshiarpur
+1808,top_transactions,District,punjab,jalandhar
+1809,top_transactions,District,punjab,kapurthala
+1810,top_transactions,District,punjab,ludhiana
+1811,top_transactions,District,punjab,pathankot
+1812,top_transactions,District,punjab,patiala
+1813,top_transactions,District,punjab,sangrur
+1814,top_transactions,District,punjab,sas nagar
+1815,top_transactions,District,rajasthan,ajmer
+1816,top_transactions,District,rajasthan,alwar
+1817,top_transactions,District,rajasthan,bhilwara
+1818,top_transactions,District,rajasthan,bikaner
+1819,top_transactions,District,rajasthan,dausa
+1820,top_transactions,District,rajasthan,ganganagar
+1821,top_transactions,District,rajasthan,jaipur
+1822,top_transactions,District,rajasthan,jhunjhunu
+1823,top_transactions,District,rajasthan,jodhpur
+1824,top_transactions,District,rajasthan,kota
+1825,top_transactions,District,rajasthan,nagaur
+1826,top_transactions,District,rajasthan,sikar
+1827,top_transactions,District,rajasthan,udaipur
+1828,top_transactions,District,sikkim,east
+1829,top_transactions,District,sikkim,north
+1830,top_transactions,District,sikkim,south
+1831,top_transactions,District,sikkim,west
+1832,top_transactions,District,tamil-nadu,chengalpattu
+1833,top_transactions,District,tamil-nadu,chennai
+1834,top_transactions,District,tamil-nadu,coimbatore
+1835,top_transactions,District,tamil-nadu,erode
+1836,top_transactions,District,tamil-nadu,kancheepuram
+1837,top_transactions,District,tamil-nadu,krishnagiri
+1838,top_transactions,District,tamil-nadu,madurai
+1839,top_transactions,District,tamil-nadu,salem
+1840,top_transactions,District,tamil-nadu,thiruvallur
+1841,top_transactions,District,tamil-nadu,tiruchirappalli
+1842,top_transactions,District,tamil-nadu,tiruppur
+1843,top_transactions,District,tamil-nadu,vellore
+1844,top_transactions,District,telangana,bhadradri kothagudem
+1845,top_transactions,District,telangana,hyderabad
+1846,top_transactions,District,telangana,karimnagar
+1847,top_transactions,District,telangana,khammam
+1848,top_transactions,District,telangana,medchal malkajgiri
+1849,top_transactions,District,telangana,nalgonda
+1850,top_transactions,District,telangana,nirmal
+1851,top_transactions,District,telangana,nizamabad
+1852,top_transactions,District,telangana,peddapalle
+1853,top_transactions,District,telangana,rangareddy
+1854,top_transactions,District,telangana,sangareddy
+1855,top_transactions,District,telangana,siddipet
+1856,top_transactions,District,telangana,warangal urban
+1857,top_transactions,District,tripura,dhalai
+1858,top_transactions,District,tripura,gomati
+1859,top_transactions,District,tripura,khowai
+1860,top_transactions,District,tripura,north tripura
+1861,top_transactions,District,tripura,sepahijala
+1862,top_transactions,District,tripura,south tripura
+1863,top_transactions,District,tripura,unakoti
+1864,top_transactions,District,tripura,west tripura
+1865,top_transactions,District,uttar-pradesh,agra
+1866,top_transactions,District,uttar-pradesh,aligarh
+1867,top_transactions,District,uttar-pradesh,bareilly
+1868,top_transactions,District,uttar-pradesh,bijnor
+1869,top_transactions,District,uttar-pradesh,gautam buddha nagar
+1870,top_transactions,District,uttar-pradesh,ghaziabad
+1871,top_transactions,District,uttar-pradesh,gorakhpur
+1872,top_transactions,District,uttar-pradesh,kanpur nagar
+1873,top_transactions,District,uttar-pradesh,kheri
+1874,top_transactions,District,uttar-pradesh,lucknow
+1875,top_transactions,District,uttar-pradesh,meerut
+1876,top_transactions,District,uttar-pradesh,moradabad
+1877,top_transactions,District,uttar-pradesh,prayagraj
+1878,top_transactions,District,uttar-pradesh,sitapur
+1879,top_transactions,District,uttar-pradesh,varanasi
+1880,top_transactions,District,uttarakhand,almora
+1881,top_transactions,District,uttarakhand,chamoli
+1882,top_transactions,District,uttarakhand,dehradun
+1883,top_transactions,District,uttarakhand,haridwar
+1884,top_transactions,District,uttarakhand,nainital
+1885,top_transactions,District,uttarakhand,pauri garhwal
+1886,top_transactions,District,uttarakhand,pithoragarh
+1887,top_transactions,District,uttarakhand,rudraprayag
+1888,top_transactions,District,uttarakhand,tehri garhwal
+1889,top_transactions,District,uttarakhand,udham singh nagar
+1890,top_transactions,District,uttarakhand,uttarkashi
+1891,top_transactions,District,west-bengal,bankura
+1892,top_transactions,District,west-bengal,birbhum
+1893,top_transactions,District,west-bengal,hooghly
+1894,top_transactions,District,west-bengal,howrah
+1895,top_transactions,District,west-bengal,kolkata
+1896,top_transactions,District,west-bengal,maldah
+1897,top_transactions,District,west-bengal,murshidabad
+1898,top_transactions,District,west-bengal,nadia
+1899,top_transactions,District,west-bengal,north twenty four parganas
+1900,top_transactions,District,west-bengal,paschim bardhaman
+1901,top_transactions,District,west-bengal,paschim medinipur
+1902,top_transactions,District,west-bengal,purba bardhaman
+1903,top_transactions,District,west-bengal,purba medinipur
+1904,top_transactions,District,west-bengal,purulia
+1905,top_transactions,District,west-bengal,south twenty four parganas
+1906,top_users,District,andaman-&-nicobar-islands,nicobars
+1907,top_users,District,andaman-&-nicobar-islands,north and middle andaman
+1908,top_users,District,andaman-&-nicobar-islands,south andaman
+1909,top_users,District,andhra-pradesh,anantapur
+1910,top_users,District,andhra-pradesh,chittoor
+1911,top_users,District,andhra-pradesh,east godavari
+1912,top_users,District,andhra-pradesh,guntur
+1913,top_users,District,andhra-pradesh,krishna
+1914,top_users,District,andhra-pradesh,kurnool
+1915,top_users,District,andhra-pradesh,prakasam
+1916,top_users,District,andhra-pradesh,spsr nellore
+1917,top_users,District,andhra-pradesh,visakhapatnam
+1918,top_users,District,andhra-pradesh,west godavari
+1919,top_users,District,arunachal-pradesh,changlang
+1920,top_users,District,arunachal-pradesh,east siang
+1921,top_users,District,arunachal-pradesh,lohit
+1922,top_users,District,arunachal-pradesh,lower dibang valley
+1923,top_users,District,arunachal-pradesh,lower subansiri
+1924,top_users,District,arunachal-pradesh,namsai
+1925,top_users,District,arunachal-pradesh,papum pare
+1926,top_users,District,arunachal-pradesh,tawang
+1927,top_users,District,arunachal-pradesh,tirap
+1928,top_users,District,arunachal-pradesh,upper subansiri
+1929,top_users,District,arunachal-pradesh,west kameng
+1930,top_users,District,arunachal-pradesh,west siang
+1931,top_users,District,assam,barpeta
+1932,top_users,District,assam,cachar
+1933,top_users,District,assam,dhubri
+1934,top_users,District,assam,dibrugarh
+1935,top_users,District,assam,golaghat
+1936,top_users,District,assam,jorhat
+1937,top_users,District,assam,kamrup
+1938,top_users,District,assam,kamrup metropolitan
+1939,top_users,District,assam,nagaon
+1940,top_users,District,assam,sonitpur
+1941,top_users,District,assam,tinsukia
+1942,top_users,District,bihar,bhagalpur
+1943,top_users,District,bihar,darbhanga
+1944,top_users,District,bihar,gaya
+1945,top_users,District,bihar,madhubani
+1946,top_users,District,bihar,muzaffarpur
+1947,top_users,District,bihar,nalanda
+1948,top_users,District,bihar,pashchim champaran
+1949,top_users,District,bihar,patna
+1950,top_users,District,bihar,purbi champaran
+1951,top_users,District,bihar,samastipur
+1952,top_users,District,bihar,saran
+1953,top_users,District,bihar,vaishali
+1954,top_users,District,chandigarh,chandigarh
+1955,top_users,District,chhattisgarh,baloda bazar
+1956,top_users,District,chhattisgarh,bilaspur
+1957,top_users,District,chhattisgarh,durg
+1958,top_users,District,chhattisgarh,janjgir champa
+1959,top_users,District,chhattisgarh,korba
+1960,top_users,District,chhattisgarh,mahasamund
+1961,top_users,District,chhattisgarh,raigarh
+1962,top_users,District,chhattisgarh,raipur
+1963,top_users,District,chhattisgarh,rajnandgaon
+1964,top_users,District,chhattisgarh,surguja
+1965,top_users,District,dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli
+1966,top_users,District,dadra-&-nagar-haveli-&-daman-&-diu,daman
+1967,top_users,District,dadra-&-nagar-haveli-&-daman-&-diu,diu
+1968,top_users,District,delhi,central delhi
+1969,top_users,District,delhi,east
+1970,top_users,District,delhi,new delhi
+1971,top_users,District,delhi,north
+1972,top_users,District,delhi,north west
+1973,top_users,District,delhi,shahdara
+1974,top_users,District,delhi,south
+1975,top_users,District,delhi,south east delhi
+1976,top_users,District,delhi,south west
+1977,top_users,District,delhi,west
+1978,top_users,District,goa,north goa
+1979,top_users,District,goa,south goa
+1980,top_users,District,gujarat,ahmadabad
+1981,top_users,District,gujarat,banas kantha
+1982,top_users,District,gujarat,bharuch
+1983,top_users,District,gujarat,bhavnagar
+1984,top_users,District,gujarat,gandhinagar
+1985,top_users,District,gujarat,kachchh
+1986,top_users,District,gujarat,mahesana
+1987,top_users,District,gujarat,rajkot
+1988,top_users,District,gujarat,surat
+1989,top_users,District,gujarat,vadodara
+1990,top_users,District,gujarat,valsad
+1991,top_users,District,haryana,ambala
+1992,top_users,District,haryana,bhiwani
+1993,top_users,District,haryana,faridabad
+1994,top_users,District,haryana,gurugram
+1995,top_users,District,haryana,hisar
+1996,top_users,District,haryana,jhajjar
+1997,top_users,District,haryana,karnal
+1998,top_users,District,haryana,palwal
+1999,top_users,District,haryana,panipat
+2000,top_users,District,haryana,rewari
+2001,top_users,District,haryana,rohtak
+2002,top_users,District,haryana,sirsa
+2003,top_users,District,haryana,sonipat
+2004,top_users,District,himachal-pradesh,bilaspur
+2005,top_users,District,himachal-pradesh,chamba
+2006,top_users,District,himachal-pradesh,hamirpur
+2007,top_users,District,himachal-pradesh,kangra
+2008,top_users,District,himachal-pradesh,kullu
+2009,top_users,District,himachal-pradesh,mandi
+2010,top_users,District,himachal-pradesh,shimla
+2011,top_users,District,himachal-pradesh,sirmaur
+2012,top_users,District,himachal-pradesh,solan
+2013,top_users,District,himachal-pradesh,una
+2014,top_users,District,jammu-&-kashmir,anantnag
+2015,top_users,District,jammu-&-kashmir,baramulla
+2016,top_users,District,jammu-&-kashmir,budgam
+2017,top_users,District,jammu-&-kashmir,jammu
+2018,top_users,District,jammu-&-kashmir,kathua
+2019,top_users,District,jammu-&-kashmir,kupwara
+2020,top_users,District,jammu-&-kashmir,pulwama
+2021,top_users,District,jammu-&-kashmir,rajouri
+2022,top_users,District,jammu-&-kashmir,samba
+2023,top_users,District,jammu-&-kashmir,srinagar
+2024,top_users,District,jammu-&-kashmir,udhampur
+2025,top_users,District,jharkhand,bokaro
+2026,top_users,District,jharkhand,deoghar
+2027,top_users,District,jharkhand,dhanbad
+2028,top_users,District,jharkhand,east singhbhum
+2029,top_users,District,jharkhand,giridih
+2030,top_users,District,jharkhand,hazaribagh
+2031,top_users,District,jharkhand,palamu
+2032,top_users,District,jharkhand,ramgarh
+2033,top_users,District,jharkhand,ranchi
+2034,top_users,District,jharkhand,saraikela kharsawan
+2035,top_users,District,karnataka,ballari
+2036,top_users,District,karnataka,belagavi
+2037,top_users,District,karnataka,bengaluru rural
+2038,top_users,District,karnataka,bengaluru urban
+2039,top_users,District,karnataka,dakshina kannada
+2040,top_users,District,karnataka,dharwad
+2041,top_users,District,karnataka,kalaburagi
+2042,top_users,District,karnataka,kolar
+2043,top_users,District,karnataka,mysuru
+2044,top_users,District,karnataka,tumakuru
+2045,top_users,District,karnataka,vijayapura
+2046,top_users,District,kerala,alappuzha
+2047,top_users,District,kerala,ernakulam
+2048,top_users,District,kerala,kannur
+2049,top_users,District,kerala,kollam
+2050,top_users,District,kerala,kottayam
+2051,top_users,District,kerala,kozhikode
+2052,top_users,District,kerala,malappuram
+2053,top_users,District,kerala,palakkad
+2054,top_users,District,kerala,thiruvananthapuram
+2055,top_users,District,kerala,thrissur
+2056,top_users,District,ladakh,kargil
+2057,top_users,District,ladakh,leh ladakh
+2058,top_users,District,lakshadweep,lakshadweep
+2059,top_users,District,madhya-pradesh,bhopal
+2060,top_users,District,madhya-pradesh,chhindwara
+2061,top_users,District,madhya-pradesh,dewas
+2062,top_users,District,madhya-pradesh,dhar
+2063,top_users,District,madhya-pradesh,gwalior
+2064,top_users,District,madhya-pradesh,indore
+2065,top_users,District,madhya-pradesh,jabalpur
+2066,top_users,District,madhya-pradesh,rewa
+2067,top_users,District,madhya-pradesh,sagar
+2068,top_users,District,madhya-pradesh,satna
+2069,top_users,District,madhya-pradesh,ujjain
+2070,top_users,District,maharashtra,ahmednagar
+2071,top_users,District,maharashtra,aurangabad
+2072,top_users,District,maharashtra,mumbai
+2073,top_users,District,maharashtra,mumbai suburban
+2074,top_users,District,maharashtra,nagpur
+2075,top_users,District,maharashtra,nashik
+2076,top_users,District,maharashtra,palghar
+2077,top_users,District,maharashtra,pune
+2078,top_users,District,maharashtra,raigad
+2079,top_users,District,maharashtra,solapur
+2080,top_users,District,maharashtra,thane
+2081,top_users,District,manipur,bishnupur
+2082,top_users,District,manipur,chandel
+2083,top_users,District,manipur,churachandpur
+2084,top_users,District,manipur,imphal east
+2085,top_users,District,manipur,imphal west
+2086,top_users,District,manipur,jiribam
+2087,top_users,District,manipur,kakching
+2088,top_users,District,manipur,kangpokpi
+2089,top_users,District,manipur,tamenglong
+2090,top_users,District,manipur,thoubal
+2091,top_users,District,manipur,ukhrul
+2092,top_users,District,meghalaya,east garo hills
+2093,top_users,District,meghalaya,east jaintia hills
+2094,top_users,District,meghalaya,east khasi hills
+2095,top_users,District,meghalaya,north garo hills
+2096,top_users,District,meghalaya,ribhoi
+2097,top_users,District,meghalaya,south garo hills
+2098,top_users,District,meghalaya,south west garo hills
+2099,top_users,District,meghalaya,west garo hills
+2100,top_users,District,meghalaya,west jaintia hills
+2101,top_users,District,meghalaya,west khasi hills
+2102,top_users,District,mizoram,aizawl
+2103,top_users,District,mizoram,champhai
+2104,top_users,District,mizoram,kolasib
+2105,top_users,District,mizoram,lawngtlai
+2106,top_users,District,mizoram,lunglei
+2107,top_users,District,mizoram,mamit
+2108,top_users,District,mizoram,saiha
+2109,top_users,District,mizoram,serchhip
+2110,top_users,District,nagaland,dimapur
+2111,top_users,District,nagaland,kiphire
+2112,top_users,District,nagaland,kohima
+2113,top_users,District,nagaland,mokokchung
+2114,top_users,District,nagaland,mon
+2115,top_users,District,nagaland,peren
+2116,top_users,District,nagaland,phek
+2117,top_users,District,nagaland,tuensang
+2118,top_users,District,nagaland,wokha
+2119,top_users,District,nagaland,zunheboto
+2120,top_users,District,odisha,anugul
+2121,top_users,District,odisha,baleshwar
+2122,top_users,District,odisha,bhadrak
+2123,top_users,District,odisha,cuttack
+2124,top_users,District,odisha,ganjam
+2125,top_users,District,odisha,jajapur
+2126,top_users,District,odisha,kendujhar
+2127,top_users,District,odisha,khordha
+2128,top_users,District,odisha,mayurbhanj
+2129,top_users,District,odisha,puri
+2130,top_users,District,odisha,sundargarh
+2131,top_users,District,puducherry,karaikal
+2132,top_users,District,puducherry,mahe
+2133,top_users,District,puducherry,puducherry
+2134,top_users,District,puducherry,yanam
+2135,top_users,District,punjab,amritsar
+2136,top_users,District,punjab,bathinda
+2137,top_users,District,punjab,fazilka
+2138,top_users,District,punjab,gurdaspur
+2139,top_users,District,punjab,hoshiarpur
+2140,top_users,District,punjab,jalandhar
+2141,top_users,District,punjab,ludhiana
+2142,top_users,District,punjab,patiala
+2143,top_users,District,punjab,sangrur
+2144,top_users,District,punjab,sas nagar
+2145,top_users,District,rajasthan,ajmer
+2146,top_users,District,rajasthan,alwar
+2147,top_users,District,rajasthan,bhilwara
+2148,top_users,District,rajasthan,jaipur
+2149,top_users,District,rajasthan,jhunjhunu
+2150,top_users,District,rajasthan,jodhpur
+2151,top_users,District,rajasthan,kota
+2152,top_users,District,rajasthan,nagaur
+2153,top_users,District,rajasthan,sikar
+2154,top_users,District,rajasthan,udaipur
+2155,top_users,District,sikkim,east
+2156,top_users,District,sikkim,north
+2157,top_users,District,sikkim,south
+2158,top_users,District,sikkim,west
+2159,top_users,District,tamil-nadu,chengalpattu
+2160,top_users,District,tamil-nadu,chennai
+2161,top_users,District,tamil-nadu,coimbatore
+2162,top_users,District,tamil-nadu,kancheepuram
+2163,top_users,District,tamil-nadu,krishnagiri
+2164,top_users,District,tamil-nadu,madurai
+2165,top_users,District,tamil-nadu,salem
+2166,top_users,District,tamil-nadu,thiruvallur
+2167,top_users,District,tamil-nadu,tiruchirappalli
+2168,top_users,District,tamil-nadu,tiruppur
+2169,top_users,District,telangana,bhadradri kothagudem
+2170,top_users,District,telangana,hyderabad
+2171,top_users,District,telangana,karimnagar
+2172,top_users,District,telangana,khammam
+2173,top_users,District,telangana,medchal malkajgiri
+2174,top_users,District,telangana,nalgonda
+2175,top_users,District,telangana,nizamabad
+2176,top_users,District,telangana,peddapalle
+2177,top_users,District,telangana,rangareddy
+2178,top_users,District,telangana,sangareddy
+2179,top_users,District,telangana,siddipet
+2180,top_users,District,telangana,warangal urban
+2181,top_users,District,tripura,dhalai
+2182,top_users,District,tripura,gomati
+2183,top_users,District,tripura,khowai
+2184,top_users,District,tripura,north tripura
+2185,top_users,District,tripura,sepahijala
+2186,top_users,District,tripura,south tripura
+2187,top_users,District,tripura,unakoti
+2188,top_users,District,tripura,west tripura
+2189,top_users,District,uttar-pradesh,agra
+2190,top_users,District,uttar-pradesh,bareilly
+2191,top_users,District,uttar-pradesh,gautam buddha nagar
+2192,top_users,District,uttar-pradesh,ghaziabad
+2193,top_users,District,uttar-pradesh,gorakhpur
+2194,top_users,District,uttar-pradesh,kanpur nagar
+2195,top_users,District,uttar-pradesh,lucknow
+2196,top_users,District,uttar-pradesh,meerut
+2197,top_users,District,uttar-pradesh,prayagraj
+2198,top_users,District,uttar-pradesh,varanasi
+2199,top_users,District,uttarakhand,almora
+2200,top_users,District,uttarakhand,chamoli
+2201,top_users,District,uttarakhand,dehradun
+2202,top_users,District,uttarakhand,haridwar
+2203,top_users,District,uttarakhand,nainital
+2204,top_users,District,uttarakhand,pauri garhwal
+2205,top_users,District,uttarakhand,pithoragarh
+2206,top_users,District,uttarakhand,tehri garhwal
+2207,top_users,District,uttarakhand,udham singh nagar
+2208,top_users,District,uttarakhand,uttarkashi
+2209,top_users,District,west-bengal,hooghly
+2210,top_users,District,west-bengal,howrah
+2211,top_users,District,west-bengal,kolkata
+2212,top_users,District,west-bengal,murshidabad
+2213,top_users,District,west-bengal,nadia
+2214,top_users,District,west-bengal,north twenty four parganas
+2215,top_users,District,west-bengal,paschim bardhaman
+2216,top_users,District,west-bengal,paschim medinipur
+2217,top_users,District,west-bengal,purba bardhaman
+2218,top_users,District,west-bengal,purba medinipur
+2219,top_users,District,west-bengal,south twenty four parganas

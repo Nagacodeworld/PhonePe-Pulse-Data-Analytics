@@ -1,0 +1,7 @@
+source_file,rows,period_coverage,blank_values,business_key_duplicate_rows,exact_duplicate_rows,numeric_parse_issues,negative_values,distinct_dimensions,numeric_ranges,source_export
+aggregated_transaction.csv,3594,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1,2,3,4",0,0,0,0,0,states=36; trans_type=5,trans_counts 2..1.026e+09; amount 34.4..2.393e+12,pass
+aggregated_user.csv,6732,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1",0,0,0,0,0,states=36; brand=20,user_counts 10..1.134e+07; percentage 0.005158..0.4784,pass
+map_transaction.csv,14636,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1,2,3,4",0,0,0,0,0,states=36; district=723,trans_counts 2..1.134e+09; amount 169.9..1.754e+12,pass
+map_user.csv,14640,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1,2,3,4",0,0,0,0,0,states=36; district=723,registered_user_counts 22..1.465e+07,pass
+top_transaction.csv,5920,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1,2,3,4",0,0,0,0,0,states=36; district=364,trans_counts 442..1.134e+09; amount 5.472e+05..1.754e+12,pass
+top_user.csv,5920,"2018:Q1,2,3,4; 2019:Q1,2,3,4; 2020:Q1,2,3,4; 2021:Q1,2,3,4; 2022:Q1,2,3,4",0,0,0,0,0,states=36; district=309,registered_user_counts 168..1.465e+07,pass

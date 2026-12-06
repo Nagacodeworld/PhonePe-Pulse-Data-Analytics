@@ -1,0 +1,13 @@
+dataset,check,source_value,comparison_value,status,tolerance
+aggregated_transactions,sum:transaction_count,71723727320.0,,reported,
+aggregated_transactions,sum:transaction_amount,121405928105735.48,,reported,
+aggregated_users,sum:brand_user_count,3460325192.0,,reported,
+aggregated_users,sum:brand_share,611.9999999999967,,reported,
+map_transactions,sum:transaction_count,71723727320.0,,reported,
+map_transactions,sum:transaction_amount,121405928105735.62,,reported,
+map_users,sum:registered_users,4702018673.0,,reported,
+top_transactions,sum:transaction_count,57262100761.0,,reported,
+top_transactions,sum:transaction_amount,93250868613968.03,,reported,
+top_users,sum:registered_users,3159988593.0,,reported,
+aggregated_transactions vs map_transactions,reconcile:transaction_count,71723727320.0,71723727320.0,pass,0.07172372732
+aggregated_transactions vs map_transactions,reconcile:transaction_amount,121405928105735.48,121405928105735.62,pass,121.40592810573548

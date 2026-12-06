@@ -1,0 +1,22 @@
+2026-12-05 18:03:27,108 ERROR phonepe_insights: Insight generation failed: single positional indexer is out-of-bounds
+Traceback (most recent call last):
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\generate_business_insights.py", line 226, in main
+    insights, checks = calculate_insights(args.project_root)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\generate_business_insights.py", line 160, in calculate_insights
+    lead_brand = latest_brand.sort_values("brand_user_count", ascending=False).iloc[0]
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ngawa\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1207, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ngawa\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1773, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ngawa\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1706, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+2026-12-05 18:04:50,957 INFO phonepe_insights: Generated 15 evidence-based insights; 4 source checks passed.
+2026-12-05 18:06:36,503 INFO phonepe_insights: Generated 15 evidence-based insights; 4 source checks passed.
+2026-12-05 18:07:29,677 INFO phonepe_insights: Generated 15 evidence-based insights; 4 source checks passed.
+2026-12-05 18:07:58,203 INFO phonepe_insights: Generated 15 evidence-based insights; 4 source checks passed.
+2026-12-05 19:13:31,485 INFO phonepe_insights: Generated 15 evidence-based insights; 4 source checks passed.

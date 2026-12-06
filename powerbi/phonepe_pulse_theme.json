@@ -1,0 +1,47 @@
+{
+  "name": "PhonePe Pulse FinTech",
+  "dataColors": [
+    "#5F259F",
+    "#7B3FC6",
+    "#9B6AD6",
+    "#C3A2E8",
+    "#34145C",
+    "#3B82C4",
+    "#18A58B",
+    "#F0B429",
+    "#E76F51",
+    "#667085"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#241B2F",
+  "tableAccent": "#5F259F",
+  "good": "#16845B",
+  "neutral": "#E6A700",
+  "bad": "#C43D4B",
+  "maximum": "#5F259F",
+  "center": "#F4EFFA",
+  "minimum": "#FFFFFF",
+  "null": "#E7E2EB",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#241B2F"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#241B2F"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#5F259F"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#51465B"
+    }
+  }
+}

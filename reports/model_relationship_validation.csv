@@ -1,0 +1,13 @@
+fact,dimension,foreign_key,dimension_key,rows_checked,orphan_keys,status
+Fact_Transactions,Dim_Date,PeriodKey,PeriodKey,3594,0,pass
+Fact_Transactions,Dim_Geography,GeographyKey,GeographyKey,3594,0,pass
+Fact_Transactions,Dim_Category,CategoryKey,CategoryKey,3594,0,pass
+Fact_TransactionGeography,Dim_Date,PeriodKey,PeriodKey,14636,0,pass
+Fact_TransactionGeography,Dim_Geography,GeographyKey,GeographyKey,14636,0,pass
+Fact_Users,Dim_Date,PeriodKey,PeriodKey,14640,0,pass
+Fact_Users,Dim_Geography,GeographyKey,GeographyKey,14640,0,pass
+Fact_UserBrands,Dim_Date,PeriodKey,PeriodKey,6732,0,pass
+Fact_UserBrands,Dim_Geography,GeographyKey,GeographyKey,6732,0,pass
+Fact_UserBrands,Dim_DeviceBrand,BrandKey,BrandKey,6732,0,pass
+Fact_Top,Dim_Date,PeriodKey,PeriodKey,11840,0,pass
+Fact_Top,Dim_Geography,GeographyKey,GeographyKey,11840,0,pass

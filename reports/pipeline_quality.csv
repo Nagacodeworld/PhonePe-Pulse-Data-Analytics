@@ -1,0 +1,8 @@
+dataset,source_file,rows_read,rows_after_cleaning,exact_duplicate_rows_removed,business_key,missing_values,merge_status
+aggregated_transactions,aggregated_transaction.csv,3594.0,3594,0.0,state|year|quarter|transaction_type,0.0,
+aggregated_users,aggregated_user.csv,6732.0,6732,0.0,state|year|quarter|brand,0.0,
+map_transactions,map_transaction.csv,14636.0,14636,0.0,state|year|quarter|district,0.0,
+map_users,map_user.csv,14640.0,14640,0.0,state|year|quarter|district,0.0,
+top_transactions,top_transaction.csv,5920.0,5920,0.0,state|year|quarter|district,0.0,
+top_users,top_user.csv,5920.0,5920,0.0,state|year|quarter|district,0.0,
+top_districts,,,0,,,,skipped_incompatible_keys

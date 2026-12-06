@@ -1,0 +1,5 @@
+source,rows,coverage,status,measure_checks
+aggregated_transaction.csv,3594,"2018: Q1,2,3,4; 2019: Q1,2,3,4; 2020: Q1,2,3,4; 2021: Q1,2,3,4; 2022: Q1,2,3,4",pass,trans_counts total matched; amount total matched
+map_transaction.csv,14636,"2018: Q1,2,3,4; 2019: Q1,2,3,4; 2020: Q1,2,3,4; 2021: Q1,2,3,4; 2022: Q1,2,3,4",pass,trans_counts total matched; amount total matched
+map_user.csv,14640,"2018: Q1,2,3,4; 2019: Q1,2,3,4; 2020: Q1,2,3,4; 2021: Q1,2,3,4; 2022: Q1,2,3,4",pass,registered_user_counts total matched
+aggregated_user.csv,6732,"2018: Q1,2,3,4; 2019: Q1,2,3,4; 2020: Q1,2,3,4; 2021: Q1,2,3,4; 2022: Q1",pass,user_counts total matched

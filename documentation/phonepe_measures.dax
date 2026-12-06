@@ -1,0 +1,249 @@
+-- PhonePe Pulse measures for the Phase 4 model.
+-- Create these as measures in Power BI Desktop (not calculated columns).
+
+Total Transactions =
+SUM ( Fact_Transactions[TransactionCount] )
+
+Total Transaction Value =
+SUM ( Fact_Transactions[TransactionAmount] )
+
+Average Transaction Value =
+DIVIDE ( [Total Transaction Value], [Total Transactions] )
+
+Previous Year Transactions =
+VAR CurrentYear = MAX ( Dim_Date[Year] )
+VAR VisibleQuarters = VALUES ( Dim_Date[Quarter] )
+RETURN
+    IF (
+        ISBLANK ( CurrentYear ),
+        BLANK (),
+        CALCULATE (
+            [Total Transactions],
+            REMOVEFILTERS ( Dim_Date ),
+            Dim_Date[Year] = CurrentYear - 1,
+            TREATAS ( VisibleQuarters, Dim_Date[Quarter] )
+        )
+    )
+
+YoY Growth =
+DIVIDE (
+    [Total Transactions] - [Previous Year Transactions],
+    [Previous Year Transactions]
+)
+
+Transaction CAGR =
+VAR SelectedYears = ALLSELECTED ( Dim_Date[Year] )
+VAR FirstYear = MINX ( SelectedYears, Dim_Date[Year] )
+VAR LastYear = MAXX ( SelectedYears, Dim_Date[Year] )
+VAR YearIntervals = LastYear - FirstYear
+VAR FirstYearTransactions =
+    CALCULATE (
+        [Total Transactions],
+        REMOVEFILTERS ( Dim_Date ),
+        Dim_Date[Year] = FirstYear
+    )
+VAR LastYearTransactions =
+    CALCULATE (
+        [Total Transactions],
+        REMOVEFILTERS ( Dim_Date ),
+        Dim_Date[Year] = LastYear
+    )
+RETURN
+    IF (
+        YearIntervals <= 0
+            || FirstYearTransactions <= 0
+            || LastYearTransactions < 0,
+        BLANK (),
+        POWER (
+            DIVIDE ( LastYearTransactions, FirstYearTransactions ),
+            DIVIDE ( 1.0, YearIntervals )
+        ) - 1
+    )
+
+-- Registered users are a stock measure. Return the latest visible year-quarter
+-- to avoid adding the same registered users across multiple quarters.
+Registered Users =
+VAR LatestVisiblePeriod = MAX ( Dim_Date[PeriodKey] )
+RETURN
+    CALCULATE (
+        SUM ( Fact_Users[RegisteredUsers] ),
+        REMOVEFILTERS ( Dim_Date ),
+        Dim_Date[PeriodKey] = LatestVisiblePeriod
+    )
+
+-- Geography-only transaction measure, sourced from the map/district fact.
+District Transactions =
+SUM ( Fact_TransactionGeography[TransactionCount] )
+
+District Transaction Value =
+SUM ( Fact_TransactionGeography[TransactionAmount] )
+
+State Transaction Rank =
+VAR StateScope =
+    FILTER (
+        ALL ( Dim_Geography ),
+        Dim_Geography[GeographySource] = "aggregated_transactions"
+            && Dim_Geography[GeographyLevel] = "State"
+    )
+RETURN
+RANKX (
+    StateScope,
+    CALCULATE ( [Total Transactions] ),
+    ,
+    DESC,
+    DENSE
+)
+
+Top 10 State Flag =
+IF ( [State Transaction Rank] <= 10, 1, 0 )
+
+District Transaction Rank =
+VAR DistrictScope =
+    FILTER (
+        ALLEXCEPT ( Dim_Geography, Dim_Geography[State] ),
+        Dim_Geography[GeographySource] = "map_transactions"
+            && Dim_Geography[GeographyLevel] = "District"
+    )
+RETURN
+RANKX (
+    DistrictScope,
+    CALCULATE ( [District Transactions] ),
+    ,
+    DESC,
+    DENSE
+)
+
+Top 10 District Flag =
+IF ( [District Transaction Rank] <= 10, 1, 0 )
+
+-- Optional companion measures for the brand-user fact. Keep separate from
+-- Registered Users because the source metrics have different meanings/grains.
+Brand User Count =
+SUM ( Fact_UserBrands[BrandUserCount] )
+
+Brand Share =
+SUM ( Fact_UserBrands[BrandShare] )
+
+Average District Transaction Value =
+DIVIDE ( [District Transaction Value], [District Transactions] )
+
+Top Transactions =
+CALCULATE (
+    SUM ( Fact_Top[TransactionCount] ),
+    Fact_Top[TopSection] = "Transaction"
+)
+
+Top Transaction Value =
+CALCULATE (
+    SUM ( Fact_Top[TransactionAmount] ),
+    Fact_Top[TopSection] = "Transaction"
+)
+
+Top Registered Users =
+CALCULATE (
+    SUM ( Fact_Top[RegisteredUsers] ),
+    Fact_Top[TopSection] = "User"
+)
+
+Selected Metric Value =
+VAR DataSection =
+    SELECTEDVALUE ( Param_DataSection[DataSection], "State Transactions" )
+VAR Metric =
+    SELECTEDVALUE ( Param_MetricSelection[Metric], "Transactions" )
+RETURN
+    SWITCH (
+        DataSection,
+        "State Transactions",
+            SWITCH (
+                Metric,
+                "Transactions", [Total Transactions],
+                "Transaction Value", [Total Transaction Value],
+                "Average Transaction Value", [Average Transaction Value]
+            ),
+        "District Transactions",
+            SWITCH (
+                Metric,
+                "Transactions", [District Transactions],
+                "Transaction Value", [District Transaction Value],
+                "Average Transaction Value", [Average District Transaction Value]
+            ),
+        "Registered Users",
+            IF ( Metric = "Registered Users", [Registered Users] ),
+        "Device Brands",
+            SWITCH (
+                Metric,
+                "Brand User Count", [Brand User Count],
+                "Brand Share", [Brand Share]
+            ),
+        "Top Records",
+            SWITCH (
+                Metric,
+                "Transactions", [Top Transactions],
+                "Transaction Value", [Top Transaction Value],
+                "Registered Users", [Top Registered Users]
+            ),
+        "Merchant Payments",
+            SWITCH (
+                Metric,
+                "Transactions", CALCULATE ( [Total Transactions], Dim_Category[TransactionCategory] = "Merchant payments" ),
+                "Transaction Value", CALCULATE ( [Total Transaction Value], Dim_Category[TransactionCategory] = "Merchant payments" ),
+                "Average Transaction Value", CALCULATE ( [Average Transaction Value], Dim_Category[TransactionCategory] = "Merchant payments" )
+            )
+    )
+
+Selected User Metric =
+SWITCH (
+    SELECTEDVALUE ( Param_UserMetric[UserMetric], "Registered Users" ),
+    "Registered Users", [Registered Users],
+    "Brand User Count", [Brand User Count],
+    "Brand Share", [Brand Share]
+)
+
+Selected Growth Metric =
+SWITCH (
+    SELECTEDVALUE ( Param_GrowthPeriod[GrowthPeriod], "YoY" ),
+    "YoY", [YoY Growth],
+    "CAGR", [Transaction CAGR]
+)
+
+Selected Period Label =
+VAR YearCount = COUNTROWS ( VALUES ( Dim_Date[Year] ) )
+VAR QuarterCount = COUNTROWS ( VALUES ( Dim_Date[Quarter] ) )
+VAR YearLabel =
+    IF ( YearCount = 1, FORMAT ( MAX ( Dim_Date[Year] ), "0" ), "All Years" )
+VAR QuarterLabel =
+    IF ( QuarterCount = 1, "Q" & FORMAT ( MAX ( Dim_Date[Quarter] ), "0" ), "Selected Quarters" )
+RETURN
+    YearLabel & " | " & QuarterLabel
+
+Executive Overview Title =
+"Executive Overview | " & [Selected Period Label]
+
+Geographical Analysis Title =
+VAR StateLabel = SELECTEDVALUE ( Dim_Geography[State], "All States" )
+RETURN
+    "Geographical Analysis | " & StateLabel & " | " & [Selected Period Label]
+
+District Analysis Title =
+VAR StateLabel = SELECTEDVALUE ( Dim_Geography[State], "India" )
+RETURN
+    "District Performance | " & StateLabel & " | " & [Selected Period Label]
+
+Transaction Analysis Title =
+VAR CategoryLabel = SELECTEDVALUE ( Dim_Category[TransactionCategory], "All Categories" )
+RETURN
+    "Transaction Analysis | " & CategoryLabel & " | " & [Selected Period Label]
+
+User and Merchant Analysis Title =
+VAR UserMetricLabel = SELECTEDVALUE ( Param_UserMetric[UserMetric], "Registered Users" )
+RETURN
+    "User and Merchant Analysis | " & UserMetricLabel & " | " & [Selected Period Label]
+
+Selected Metric Chart Title =
+VAR SectionLabel = SELECTEDVALUE ( Param_DataSection[DataSection], "State Transactions" )
+VAR MetricLabel = SELECTEDVALUE ( Param_MetricSelection[Metric], "Transactions" )
+RETURN
+    SectionLabel & " | " & MetricLabel & " | " & [Selected Period Label]
+
+-- App Opens: unsupported; no app-open field exists in the supplied data.
+-- User Engagement: unsupported; no engagement numerator/denominator exists.

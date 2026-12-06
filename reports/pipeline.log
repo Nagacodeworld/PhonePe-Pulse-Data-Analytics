@@ -1,0 +1,79 @@
+2026-12-04 14:05:34,873 INFO phonepe_pipeline: Starting PhonePe Pulse pipeline; input=C:\Users\ngawa\Desktop\new intership\project 1
+2026-12-04 14:05:34,921 INFO phonepe_pipeline: aggregated_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:34,989 INFO phonepe_pipeline: Cleaned aggregated_transaction.csv: 3594 rows; exact duplicates removed=0
+2026-12-04 14:05:35,002 INFO phonepe_pipeline: aggregated_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:35,034 INFO phonepe_pipeline: Cleaned aggregated_user.csv: 6732 rows; exact duplicates removed=0
+2026-12-04 14:05:35,057 INFO phonepe_pipeline: map_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:35,125 INFO phonepe_pipeline: Cleaned map_transaction.csv: 14636 rows; exact duplicates removed=0
+2026-12-04 14:05:35,143 INFO phonepe_pipeline: map_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:35,190 INFO phonepe_pipeline: Cleaned map_user.csv: 14640 rows; exact duplicates removed=0
+2026-12-04 14:05:35,202 INFO phonepe_pipeline: top_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:35,235 INFO phonepe_pipeline: Cleaned top_transaction.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:05:35,247 INFO phonepe_pipeline: top_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:05:35,275 INFO phonepe_pipeline: Cleaned top_user.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:05:35,305 ERROR phonepe_pipeline: Pipeline failed: top_transaction and top_user do not cover identical state/year/quarter/district keys; combined top table was not produced.
+Traceback (most recent call last):
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 244, in main
+    run_pipeline(args.project_root, args.source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 222, in run_pipeline
+    top_combined = _merge_top_tables(tables)
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 185, in _merge_top_tables
+    raise PipelineError(
+    ...<2 lines>...
+    )
+PipelineError: top_transaction and top_user do not cover identical state/year/quarter/district keys; combined top table was not produced.
+2026-12-04 14:06:12,106 INFO phonepe_pipeline: Starting PhonePe Pulse pipeline; input=C:\Users\ngawa\Desktop\new intership\project 1
+2026-12-04 14:06:12,135 INFO phonepe_pipeline: aggregated_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,170 INFO phonepe_pipeline: Cleaned aggregated_transaction.csv: 3594 rows; exact duplicates removed=0
+2026-12-04 14:06:12,183 INFO phonepe_pipeline: aggregated_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,215 INFO phonepe_pipeline: Cleaned aggregated_user.csv: 6732 rows; exact duplicates removed=0
+2026-12-04 14:06:12,236 INFO phonepe_pipeline: map_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,325 INFO phonepe_pipeline: Cleaned map_transaction.csv: 14636 rows; exact duplicates removed=0
+2026-12-04 14:06:12,343 INFO phonepe_pipeline: map_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,386 INFO phonepe_pipeline: Cleaned map_user.csv: 14640 rows; exact duplicates removed=0
+2026-12-04 14:06:12,399 INFO phonepe_pipeline: top_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,429 INFO phonepe_pipeline: Cleaned top_transaction.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:06:12,439 INFO phonepe_pipeline: top_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:12,466 INFO phonepe_pipeline: Cleaned top_user.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:06:12,498 WARNING phonepe_pipeline: Skipping top table merge: incompatible key coverage (409 transaction-only keys, 409 user-only keys).
+2026-12-04 14:06:12,505 ERROR phonepe_pipeline: Pipeline failed: Transaction transaction_amount totals do not reconcile: 121405928105735.48 vs 121405928105735.62.
+Traceback (most recent call last):
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 251, in main
+    run_pipeline(args.project_root, args.source_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 233, in run_pipeline
+    validations = _validate_totals(tables)
+  File "C:\Users\ngawa\Desktop\new intership\project 1\src\phonepe_pipeline.py", line 173, in _validate_totals
+    raise PipelineError(f"Transaction {metric} totals do not reconcile: {left} vs {right}.")
+PipelineError: Transaction transaction_amount totals do not reconcile: 121405928105735.48 vs 121405928105735.62.
+2026-12-04 14:06:38,667 INFO phonepe_pipeline: Starting PhonePe Pulse pipeline; input=C:\Users\ngawa\Desktop\new intership\project 1
+2026-12-04 14:06:38,699 INFO phonepe_pipeline: aggregated_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:38,734 INFO phonepe_pipeline: Cleaned aggregated_transaction.csv: 3594 rows; exact duplicates removed=0
+2026-12-04 14:06:38,747 INFO phonepe_pipeline: aggregated_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:38,778 INFO phonepe_pipeline: Cleaned aggregated_user.csv: 6732 rows; exact duplicates removed=0
+2026-12-04 14:06:38,801 INFO phonepe_pipeline: map_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:38,866 INFO phonepe_pipeline: Cleaned map_transaction.csv: 14636 rows; exact duplicates removed=0
+2026-12-04 14:06:38,884 INFO phonepe_pipeline: map_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:38,930 INFO phonepe_pipeline: Cleaned map_user.csv: 14640 rows; exact duplicates removed=0
+2026-12-04 14:06:38,944 INFO phonepe_pipeline: top_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:38,977 INFO phonepe_pipeline: Cleaned top_transaction.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:06:38,989 INFO phonepe_pipeline: top_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-04 14:06:39,013 INFO phonepe_pipeline: Cleaned top_user.csv: 5920 rows; exact duplicates removed=0
+2026-12-04 14:06:39,048 WARNING phonepe_pipeline: Skipping top table merge: incompatible key coverage (409 transaction-only keys, 409 user-only keys).
+2026-12-04 14:06:39,209 INFO phonepe_pipeline: Pipeline completed successfully; exported 6 tables
+2026-12-05 19:13:28,929 INFO phonepe_pipeline: Starting PhonePe Pulse pipeline; input=C:\Users\ngawa\Desktop\new intership\project 1
+2026-12-05 19:13:28,983 INFO phonepe_pipeline: aggregated_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,046 INFO phonepe_pipeline: Cleaned aggregated_transaction.csv: 3594 rows; exact duplicates removed=0
+2026-12-05 19:13:29,057 INFO phonepe_pipeline: aggregated_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,082 INFO phonepe_pipeline: Cleaned aggregated_user.csv: 6732 rows; exact duplicates removed=0
+2026-12-05 19:13:29,100 INFO phonepe_pipeline: map_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,157 INFO phonepe_pipeline: Cleaned map_transaction.csv: 14636 rows; exact duplicates removed=0
+2026-12-05 19:13:29,173 INFO phonepe_pipeline: map_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,209 INFO phonepe_pipeline: Cleaned map_user.csv: 14640 rows; exact duplicates removed=0
+2026-12-05 19:13:29,220 INFO phonepe_pipeline: top_transaction.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,244 INFO phonepe_pipeline: Cleaned top_transaction.csv: 5920 rows; exact duplicates removed=0
+2026-12-05 19:13:29,253 INFO phonepe_pipeline: top_user.csv: dropped verified sequential export index Unnamed: 0
+2026-12-05 19:13:29,271 INFO phonepe_pipeline: Cleaned top_user.csv: 5920 rows; exact duplicates removed=0
+2026-12-05 19:13:29,299 WARNING phonepe_pipeline: Skipping top table merge: incompatible key coverage (409 transaction-only keys, 409 user-only keys).
+2026-12-05 19:13:29,406 INFO phonepe_pipeline: Pipeline completed successfully; exported 6 tables

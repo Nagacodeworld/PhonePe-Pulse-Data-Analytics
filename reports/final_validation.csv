@@ -1,0 +1,13 @@
+check,status,details
+source-export:aggregated_transaction.csv,pass,"3594 rows; sums matched for trans_counts, amount"
+source-export:aggregated_user.csv,pass,6732 rows; sums matched for user_counts
+source-export:map_transaction.csv,pass,"14636 rows; sums matched for trans_counts, amount"
+source-export:map_user.csv,pass,14640 rows; sums matched for registered_user_counts
+source-export:top_transaction.csv,pass,"5920 rows; sums matched for trans_counts, amount"
+source-export:top_user.csv,pass,5920 rows; sums matched for registered_user_counts
+aggregate-reconciliation:trans_counts,pass,aggregated=71723727320.00; map=71723727320.00
+aggregate-reconciliation:amount,pass,aggregated=121405928105735.48; map=121405928105735.62
+top-table-key-compatibility,documented-warning,not merged: 409 transaction-only keys and 409 user-only keys
+model-foreign-keys,pass,12 dimension-to-fact checks; zero orphan keys
+business-insight-count,pass,15 unique insights; 4 source/export validations passed
+business-insight-recalculation,pass,all 15 metric values matched independent raw-source calculations
